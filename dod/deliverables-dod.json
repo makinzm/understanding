@@ -97,9 +97,21 @@
       "scopes": ["chess"]
     },
     {
-      "id": "accounting-single-topic-structure",
-      "title": "Single topic, word count, and heading structure",
-      "check": "The document covers exactly one topic (not a grab-bag of several unrelated terms or accounts), the prose body is roughly 100-300 words, and the document uses between 3 and 5 second-level (##) section headings.",
+      "id": "accounting-single-topic",
+      "title": "Single topic per document",
+      "check": "The document covers exactly one topic (one term, one account group, or one procedure), not a grab-bag of several unrelated terms or accounts.",
+      "scopes": ["accounting"]
+    },
+    {
+      "id": "accounting-word-count",
+      "title": "Prose word count",
+      "check": "The prose body of the document (excluding tables, code blocks, and the Meta Information block) is roughly 100-300 words.",
+      "scopes": ["accounting"]
+    },
+    {
+      "id": "accounting-heading-count",
+      "title": "Second-level heading count",
+      "check": "The document uses between 3 and 5 second-level (##) section headings.",
       "scopes": ["accounting"]
     },
     {

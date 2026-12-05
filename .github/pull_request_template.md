@@ -37,7 +37,8 @@
 - [ ] Stay within the directory's declared game phase (no middlegame content in `opening/`/`ending/`)
 
 ### Accounting (if applicable)
-- [ ] Cover exactly one topic, with ~100-300 words of prose and 3-5 `##` section headings
+- [ ] Cover exactly one topic
+- [ ] Keep the prose body to ~100-300 words, with 3-5 `##` section headings
 - [ ] Give every Japanese term with kanji + hiragana furigana (e.g. 資産(しさん)) plus its English equivalent and category
 - [ ] Keep any journal entry balanced (debits = credits) with correct debit/credit sides per account
 - [ ] Name the IFRS/US GAAP equivalent of a Japanese term where one exists, flagging differences rather than a literal translation

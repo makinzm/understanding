@@ -44,7 +44,9 @@ Each item below applies only to the directory scopes shown in parentheses. "Comm
 
 ### 4. Accounting (scope: accounting)
 
-- [x] Cover exactly one topic per document, with roughly 100-300 words of prose and 3-5 `##`-level section headings
+- [x] Cover exactly one topic per document (one term, one account group, or one procedure)
+- [x] Keep the prose body (excluding tables/code/Meta Information) to roughly 100-300 words
+- [x] Use between 3 and 5 second-level (`##`) section headings
 - [x] Give every Japanese term with kanji + hiragana furigana in parentheses (e.g. 資産(しさん)), paired with its English equivalent and category
 - [x] Keep any journal entry balanced (debits equal credits) and correctly mark each account's normal debit/credit side
 - [x] Name the IFRS/US GAAP equivalent of a Japanese term where one exists, and flag any difference in meaning or classification rather than giving only a literal translation
