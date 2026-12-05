@@ -12,6 +12,7 @@ Each item below applies only to the directory scopes shown in parentheses. "Comm
 - [1. Machine Learning](#1-computer-science--machine-learning)
 - [2. Dance](#2-dance)
 - [3. Chess](#3-chess)
+- [4. Accounting](#4-accounting)
 
 
 ### 0. Common (scope: common)
@@ -40,3 +41,10 @@ Each item below applies only to the directory scopes shown in parentheses. "Comm
 - [x] Explain why each principle, opening family, or endgame technique works, not only its name
 - [x] State which broader category each named opening family or endgame technique belongs to (e.g. open vs. closed game; king-side vs. queen-side endgame)
 - [x] Stay within the directory's declared game phase (`opening/` stays opening-phase, `ending/` stays endgame-phase; no middlegame content creeping in)
+
+### 4. Accounting (scope: accounting)
+
+- [x] Cover exactly one topic per document, with roughly 100-300 words of prose and 3-5 `##`-level section headings
+- [x] Give every Japanese term with kanji + hiragana furigana in parentheses (e.g. 資産(しさん)), paired with its English equivalent and category
+- [x] Keep any journal entry balanced (debits equal credits) and correctly mark each account's normal debit/credit side
+- [x] Name the IFRS/US GAAP equivalent of a Japanese term where one exists, and flag any difference in meaning or classification rather than giving only a literal translation

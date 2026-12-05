@@ -95,6 +95,30 @@
       "title": "Game-phase scope discipline",
       "check": "A document under chess/opening/ stays within opening-phase concepts, and a document under chess/ending/ stays within endgame-phase concepts; middlegame-specific content does not creep into either.",
       "scopes": ["chess"]
+    },
+    {
+      "id": "accounting-single-topic-structure",
+      "title": "Single topic, word count, and heading structure",
+      "check": "The document covers exactly one topic (not a grab-bag of several unrelated terms or accounts), the prose body is roughly 100-300 words, and the document uses between 3 and 5 second-level (##) section headings.",
+      "scopes": ["accounting"]
+    },
+    {
+      "id": "accounting-term-furigana",
+      "title": "Japanese terminology with furigana and English equivalent",
+      "check": "Every Japanese accounting term introduced is written with its kanji followed by a hiragana furigana reading in parentheses (e.g. 資産(しさん)), paired with its standard English equivalent and category.",
+      "scopes": ["accounting"]
+    },
+    {
+      "id": "accounting-journal-entry-balance",
+      "title": "Balanced journal entries with correct debit/credit sides",
+      "check": "Any journal entry shown has total debits equal to total credits, and correctly identifies which side (debit/credit) is the normal balance for each account referenced.",
+      "scopes": ["accounting"]
+    },
+    {
+      "id": "accounting-international-standard-mapping",
+      "title": "International standard (IFRS/US GAAP) mapping",
+      "check": "Where a Japanese term or account has a standard IFRS or US GAAP equivalent, the document names that equivalent explicitly and flags any difference in meaning, classification, or label, rather than giving only a literal word-for-word translation.",
+      "scopes": ["accounting"]
     }
   ]
 }
