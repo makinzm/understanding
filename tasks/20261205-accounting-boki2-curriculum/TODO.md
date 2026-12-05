@@ -40,7 +40,7 @@ All 18 commercial-bookkeeping (商業簿記) categories complete as of PR #1060.
 - [ ] `25-process-costing/` — overview.md, equivalent-units.md, weighted-average-method.md, fifo-method.md, normal-and-abnormal-loss.md
 - [ ] `26-departmental-costing/` — overview.md, direct-allocation-method.md, step-down-allocation-method.md, reciprocal-allocation-method.md
 - [ ] `27-joint-and-by-products/` — joint-products.md, by-products.md
-- [ ] `28-standard-costing/` — overview.md, material-price-variance.md, material-quantity-variance.md, labor-rate-variance.md, labor-efficiency-variance.md, overhead-spending-variance.md, overhead-volume-variance.md
+- [x] `28-standard-costing/` — overview.md, overhead-spending-variance.md, overhead-volume-variance.md (material/labor variances already covered in 21/22, not duplicated here)
 - [ ] `29-direct-costing-and-cvp/` — direct-vs-full-costing.md, cvp-analysis.md, break-even-point.md, contribution-margin.md, segment-profit-reporting.md
 - [ ] `30-budgeting/` — master-budget.md, flexible-budget.md, budget-variance-analysis.md
 
