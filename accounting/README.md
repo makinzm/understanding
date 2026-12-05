@@ -11,12 +11,15 @@ Each file covers exactly one topic (one term, one account group, or one procedur
 100-300 words of prose with 3-5 `##` sections, so topics can be studied and reviewed
 independently.
 
-- `01-basic/` — foundational terminology and the debit/credit convention shared by every
-  later topic (e.g. `terminology.md`).
-- Further numbered subdirectories (e.g. `02-<category>/`) are added as the Nissho Boki 2nd
-  Grade syllabus is broken down topic by topic: commercial bookkeeping (商業簿記(しょうぎょうぼき))
-  corporate-accounting topics (bonds, shares, consolidated statements) and industrial/cost
-  bookkeeping (工業簿記(こうぎょうぼき)).
+- `01-basic/` through `18-revenue-recognition/` — commercial bookkeeping (商業簿記(しょうぎょうぼき)):
+  foundational terminology through corporate-accounting topics (bonds, shares, consolidated
+  statements, cash flow, financial-statement formats, revenue recognition).
+- `20-cost-accounting-basics/` through `30-budgeting/` — industrial bookkeeping / cost
+  accounting (工業簿記・原価計算(こうぎょうぼき・げんかけいさん)): cost classification, job-order and
+  process costing, departmental allocation, standard costing, direct costing/CVP, and
+  budgeting.
+
+Full topic list: [`tasks/20261205-accounting-boki2-curriculum/TODO.md`](../tasks/20261205-accounting-boki2-curriculum/TODO.md).
 
 ## DoD
 

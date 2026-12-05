@@ -32,24 +32,28 @@ All 18 commercial-bookkeeping (商業簿記) categories complete as of PR #1060.
 
 ## Industrial bookkeeping / cost accounting (工業簿記・原価計算)
 
-- [ ] `20-cost-accounting-basics/` — purpose-and-flow.md, classification-by-tracing.md, classification-by-behavior.md, cost-accounting-cycle.md
-- [ ] `21-material-costs/` — accounting.md, purchase-and-issue.md, variance.md
-- [ ] `22-labor-costs/` — accounting.md, direct-vs-indirect.md, variance.md
-- [ ] `23-overhead-costs/` — accounting.md, allocation-rates.md, application-and-variance.md
-- [ ] `24-job-order-costing/` — overview.md, job-cost-sheet.md, worked-example.md
-- [ ] `25-process-costing/` — overview.md, equivalent-units.md, weighted-average-method.md, fifo-method.md, normal-and-abnormal-loss.md
-- [ ] `26-departmental-costing/` — overview.md, direct-allocation-method.md, step-down-allocation-method.md, reciprocal-allocation-method.md
-- [ ] `27-joint-and-by-products/` — joint-products.md, by-products.md
+- [x] `20-cost-accounting-basics/` — purpose-and-flow.md, classification-by-tracing.md, classification-by-behavior.md, cost-accounting-cycle.md
+- [x] `21-material-costs/` — accounting.md, purchase-and-issue.md, variance.md
+- [x] `22-labor-costs/` — accounting.md, direct-vs-indirect.md, variance.md
+- [x] `23-overhead-costs/` — accounting.md, allocation-rates.md, application-and-variance.md
+- [x] `24-job-order-costing/` — overview.md, job-cost-sheet.md, worked-example.md
+- [x] `25-process-costing/` — overview.md, equivalent-units.md, weighted-average-method.md, fifo-method.md, normal-and-abnormal-loss.md
+- [x] `26-departmental-costing/` — overview.md, direct-allocation-method.md, step-down-allocation-method.md, reciprocal-allocation-method.md
+- [x] `27-joint-and-by-products/` — joint-products.md, by-products.md
 - [x] `28-standard-costing/` — overview.md, overhead-spending-variance.md, overhead-volume-variance.md (material/labor variances already covered in 21/22, not duplicated here)
-- [ ] `29-direct-costing-and-cvp/` — direct-vs-full-costing.md, cvp-analysis.md, break-even-point.md, contribution-margin.md, segment-profit-reporting.md
-- [ ] `30-budgeting/` — master-budget.md, flexible-budget.md, budget-variance-analysis.md
+- [x] `29-direct-costing-and-cvp/` — direct-vs-full-costing.md, cvp-analysis.md, break-even-point.md, contribution-margin.md, segment-profit-reporting.md
+- [x] `30-budgeting/` — master-budget.md, flexible-budget.md, budget-variance-analysis.md
+
+All 11 cost-accounting categories complete as of this branch.
 
 ## Per-category README
 
-- [ ] One short `README.md` per numbered category directory (index + scope), ~29 files.
+- [x] One short `README.md` per numbered category directory (index + scope) — done for every category, 01 through 30.
 
 ## Delivery
 
-- [ ] Commit per category directory, `make test` after each batch.
-- [ ] Open a PR once a logical group of categories is complete (grouping to keep PRs reviewable — plan: PR per ~5-7 categories rather than one 250-file PR).
-- [ ] Spot-check DoD compliance per category (not every file) by running the live `dod-understanding-accounting-*` Agents on 1 file per category, since exhaustive per-file agent review across ~250 files is not cost-effective; self-check every file against the same rubric while writing it.
+- [x] Commit per category directory, `make test` after each batch.
+- [x] Open a PR once a logical group of categories is complete — PR #1060 (01-18, merged), this branch (20-30, cost accounting).
+- [x] Spot-check DoD compliance via live `dod-understanding-accounting-*` Agents on several files (see PR #1060 discussion); self-checked every file against the same rubric while writing it.
+
+**Curriculum complete**: all 29 categories (01, 02-18 commercial bookkeeping; 20-30 cost accounting), ~130 content files + 29 category READMEs.
