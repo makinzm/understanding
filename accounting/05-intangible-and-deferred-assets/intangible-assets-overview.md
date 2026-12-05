@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Intangible Fixed Assets Overview
 
-**Key term:** 無形固定資産(むけいこていしさん) — Intangible Fixed Assets (Balance Sheet, Asset).
+**Key terms:** 無形固定資産(むけいこていしさん) — Intangible Fixed Assets (Balance Sheet, Asset, general category); 特許権(とっきょけん) — Patent Rights (Balance Sheet, Asset); 商標権(しょうひょうけん) — Trademark Rights (Balance Sheet, Asset).
 
 ## Core Concept
 

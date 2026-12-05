@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Lower of Cost or Market (Inventory)
 
-**Key term:** 商品評価損(しょうひんひょうかそん) — Inventory Write-Down Loss (Income Statement, Expense/Loss).
+**Key terms:** 商品評価損(しょうひんひょうかそん) — Inventory Write-Down Loss (Income Statement, Expense/Loss); 低価法(ていかほう) — Lower-of-Cost-or-Market Rule (a valuation method, not an account); 正味売却価額(しょうみばいきゃくかがく) — Net Realizable Value (a valuation basis, not an account).
 
 ## Core Concept
 

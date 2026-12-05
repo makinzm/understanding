@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Fixed Asset Acquisition Cost
 
-**Key term:** 取得原価(しゅとくげんか) — Acquisition Cost (Balance Sheet, Asset — the capitalized cost basis of a fixed asset such as 備品(びひん), Equipment).
+**Key terms:** 取得原価(しゅとくげんか) — Acquisition Cost (Balance Sheet, Asset — the capitalized cost basis of a fixed asset such as 備品(びひん), Equipment); 固定資産(こていしさん) — Fixed Asset (Balance Sheet, Asset, general category); 本体価格(ほんたいかかく) — Purchase Price (a cost component, not a separate account); 購入手数料(こうにゅうてすうりょう) — Purchase Commission (a cost component, not a separate account).
 
 ## Core Concept
 

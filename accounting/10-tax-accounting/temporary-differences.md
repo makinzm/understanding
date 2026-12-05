@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Temporary vs. Permanent Differences
 
-**Key terms:** 一時差異(いちじさい) — Temporary Difference (a classification, not an account; generates deferred tax); 永久差異(えいきゅうさい) — Permanent Difference (a classification, not an account; no deferred tax).
+**Key terms:** 一時差異(いちじさい) — Temporary Difference (a classification, not an account; generates deferred tax); 永久差異(えいきゅうさい) — Permanent Difference (a classification, not an account; no deferred tax); 交際費(こうさいひ) — Entertainment Expense (Income Statement, Expense — partially non-deductible for tax).
 
 ## Core Concept
 

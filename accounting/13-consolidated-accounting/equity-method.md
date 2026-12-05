@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Equity Method
 
-**Key term:** 持分法(もちぶんほう) — Equity Method (a measurement method, not an account; adjusts 関連会社株式, Affiliate Shares, Balance Sheet Asset).
+**Key terms:** 持分法(もちぶんほう) — Equity Method (a measurement method, not an account; adjusts 関連会社株式, Affiliate Shares, Balance Sheet Asset); 関連会社株式(かんれんがいしゃかぶしき) — Affiliate Shares (Balance Sheet, Asset).
 
 ## Core Concept
 

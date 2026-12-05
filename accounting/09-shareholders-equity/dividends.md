@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Dividends
 
-**Key term:** 未払配当金(みばらいはいとうきん) — Dividends Payable (Balance Sheet, Liability).
+**Key terms:** 未払配当金(みばらいはいとうきん) — Dividends Payable (Balance Sheet, Liability); 配当(はいとう) — Dividend (a distribution event, not an account by itself).
 
 ## Core Concept
 

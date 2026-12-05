@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Capital Expenditure vs. Revenue Expenditure (Repairs)
 
-**Key terms:** 資本的支出(しほんてきしゅっしゅつ) — Capital Expenditure (capitalized into a Balance Sheet asset); 収益的支出(しゅうえきてきしゅっしゅつ) — Revenue Expenditure (Income Statement, Expense, via 修繕費 Repair Expense).
+**Key terms:** 資本的支出(しほんてきしゅっしゅつ) — Capital Expenditure (capitalized into a Balance Sheet asset); 収益的支出(しゅうえきてきしゅっしゅつ) — Revenue Expenditure (Income Statement, Expense); 修繕費(しゅうぜんひ) — Repair Expense (Income Statement, Expense).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Capital Stock Issuance
 
-**Key term:** 資本金(しほんきん) — Capital Stock (Balance Sheet, Equity).
+**Key terms:** 資本金(しほんきん) — Capital Stock (Balance Sheet, Equity); 株式会社(かぶしきがいしゃ) — Stock Company (a legal entity type, not an account); 資本準備金(しほんじゅんびきん) — Capital Reserve (Balance Sheet, Equity).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Bond Redemption
 
-**Key term:** 社債償還益(しゃさいしょうかんえき) — Gain on Bond Redemption (Income Statement, Gain).
+**Key terms:** 社債償還益(しゃさいしょうかんえき) — Gain on Bond Redemption (Income Statement, Gain); 償還(しょうかん) — Redemption (an event, not an account by itself); 買入消却(かいいれしょうきゃく) — Early Redemption by Purchase (an event, not an account by itself).
 
 ## Core Concept
 

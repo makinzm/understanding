@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Convertible Bonds
 
-**Key term:** 転換社債(てんかんしゃさい) — Convertible Bonds (Balance Sheet, Liability — until converted into Equity).
+**Key terms:** 転換社債(てんかんしゃさい) — Convertible Bonds (Balance Sheet, Liability — until converted into Equity); 転換(てんかん) — Conversion (an event, not an account by itself).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Closing Entries Overview
 
-**Key term:** 損益(そんえき) — Income Summary (a temporary clearing account, not a permanent Balance Sheet/Income Statement account).
+**Key terms:** 損益(そんえき) — Income Summary (a temporary clearing account, not a permanent Balance Sheet/Income Statement account); 決算整理仕訳(けっさんせいりしわけ) — Closing/Adjusting Entries (procedure, not an account); 繰越利益剰余金(くりこしりえきじょうよきん) — Retained Earnings (Balance Sheet, Equity); 総合問題(そうごうもんだい) — Comprehensive Problem (an exam-question format, not an account).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Available-for-Sale Securities (その他有価証券)
 
-**Key term:** その他有価証券(そのたゆうかしょうけん) — Available-for-Sale Securities (Balance Sheet, Asset; remeasured through Equity, not Income Statement).
+**Key terms:** その他有価証券(そのたゆうかしょうけん) — Available-for-Sale Securities (Balance Sheet, Asset; remeasured through Equity, not Income Statement); その他有価証券評価差額金(そのたゆうかしょうけんひょうかさがくきん) — Valuation Difference on Available-for-Sale Securities (Balance Sheet, Equity).
 
 ## Core Concept
 

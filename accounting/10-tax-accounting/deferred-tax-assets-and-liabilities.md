@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Deferred Tax Assets and Liabilities
 
-**Key terms:** 繰延税金資産(くりえんぜいきんしさん) — Deferred Tax Asset (Balance Sheet, Asset); 繰延税金負債(くりえんぜいきんふさい) — Deferred Tax Liability (Balance Sheet, Liability).
+**Key terms:** 繰延税金資産(くりえんぜいきんしさん) — Deferred Tax Asset (Balance Sheet, Asset); 繰延税金負債(くりえんぜいきんふさい) — Deferred Tax Liability (Balance Sheet, Liability); 法定実効税率(ほうていじっこうぜいりつ) — Statutory Effective Tax Rate (a rate used in calculation, not an account).
 
 ## Core Concept
 

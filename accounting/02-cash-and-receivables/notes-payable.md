@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Notes Payable
 
-**Key term:** 支払手形(しはらいてがた) — Notes Payable (Balance Sheet, Liability).
+**Key terms:** 支払手形(しはらいてがた) — Notes Payable (Balance Sheet, Liability); 買掛金(かいかけきん) — Accounts Payable (Balance Sheet, Liability); 手形の不渡り(てがたのふわたり) — Dishonored Note (an event, not an account).
 
 ## Core Concept
 

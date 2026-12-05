@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Capital Consolidation
 
-**Key term:** 資本連結(しほんれんけつ) — Capital Consolidation (a worksheet elimination procedure, not an account; produces consolidated のれん, Goodwill, Balance Sheet Asset).
+**Key terms:** 資本連結(しほんれんけつ) — Capital Consolidation (a worksheet elimination procedure, not an account; produces consolidated のれん, Goodwill, Balance Sheet Asset); 投資と資本の相殺消去(とうしとしほんのそうさいしょうきょ) — Elimination of Investment and Capital (a worksheet procedure, not an account).
 
 ## Core Concept
 

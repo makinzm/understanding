@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Securities Impairment
 
-**Key term:** 子会社株式評価損(こがいしゃかぶしきひょうかそん) — Loss on Valuation of Subsidiary Shares (Income Statement, Loss).
+**Key terms:** 子会社株式評価損(こがいしゃかぶしきひょうかそん) — Loss on Valuation of Subsidiary Shares (Income Statement, Loss); 強制評価減(きょうせいひょうかげん) — Forced Valuation Reduction (a mandatory write-down event, not an account by itself).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Tax-Effect Accounting (Deferred Tax) Overview
 
-**Key term:** 税効果会計(ぜいこうかかいけい) — Tax-Effect Accounting (an accounting procedure, not an account; produces Balance Sheet deferred tax assets/liabilities).
+**Key terms:** 税効果会計(ぜいこうかかいけい) — Tax-Effect Accounting (an accounting procedure, not an account; produces Balance Sheet deferred tax assets/liabilities); 法定実効税率(ほうていじっこうぜいりつ) — Statutory Effective Tax Rate (a rate used in calculation, not an account).
 
 ## Core Concept
 

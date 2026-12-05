@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Straight-Line Depreciation
 
-**Key term:** 定額法(ていがくほう) — Straight-Line Method (a depreciation method, not an account; expense recorded via 減価償却費, Income Statement Expense).
+**Key terms:** 定額法(ていがくほう) — Straight-Line Method (a depreciation method, not an account; expense recorded via 減価償却費, Income Statement Expense); 月割り(つきわり) — Monthly Proration (a calculation procedure, not an account).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Held-to-Maturity Securities
 
-**Key term:** 満期保有目的の債券(まんきほゆうもくてきのさいけん) — Held-to-Maturity Securities (Balance Sheet, Asset; amortized cost, not remeasured to fair value).
+**Key terms:** 満期保有目的の債券(まんきほゆうもくてきのさいけん) — Held-to-Maturity Securities (Balance Sheet, Asset; amortized cost, not remeasured to fair value); 償却原価法(しょうきゃくげんかほう) — Amortized Cost Method (a measurement method, not an account); 有価証券利息(ゆうかしょうけんりそく) — Interest Income on Securities (Income Statement, Revenue).
 
 ## Core Concept
 

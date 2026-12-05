@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Accrual and Deferral Adjusting Entries
 
-**Key terms:** 未払費用(みばらいひよう) — Accrued Expense (Balance Sheet, Liability); 前払費用(まえばらいひよう) — Prepaid Expense (Balance Sheet, Asset).
+**Key terms:** 未払費用(みばらいひよう) — Accrued Expense (Balance Sheet, Liability); 前払費用(まえばらいひよう) — Prepaid Expense (Balance Sheet, Asset); 未収収益(みしゅうしゅうえき) — Accrued Revenue (Balance Sheet, Asset); 前受収益(まえうけしゅうえき) — Unearned Revenue (Balance Sheet, Liability).
 
 ## Core Concept
 

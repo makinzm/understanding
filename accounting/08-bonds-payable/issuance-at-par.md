@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Bonds Payable — Issuance at Par
 
-**Key term:** 社債(しゃさい) — Bonds Payable (Balance Sheet, Liability).
+**Key terms:** 社債(しゃさい) — Bonds Payable (Balance Sheet, Liability); 平価発行(へいかはっこう) — Issuance at Par (a bond-issuance scenario, not an account).
 
 ## Core Concept
 

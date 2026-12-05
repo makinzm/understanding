@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Consumption Tax (Tax-Exclusive Method)
 
-**Key terms:** 仮払消費税(かりばらいしょうひぜい) — Consumption Tax Paid (Balance Sheet, Asset, suspense); 仮受消費税(かりうけしょうひぜい) — Consumption Tax Received (Balance Sheet, Liability, suspense).
+**Key terms:** 仮払消費税(かりばらいしょうひぜい) — Consumption Tax Paid (Balance Sheet, Asset, suspense); 仮受消費税(かりうけしょうひぜい) — Consumption Tax Received (Balance Sheet, Liability, suspense); 消費税(しょうひぜい) — Consumption Tax (a tax regime, not an account by itself).
 
 ## Core Concept
 

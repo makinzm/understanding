@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Foreign Currency Transactions
 
-**Key term:** 為替差損益(かわせさそんえき) — Foreign Exchange Gain/Loss (Income Statement, Gain or Loss).
+**Key terms:** 為替差損益(かわせさそんえき) — Foreign Exchange Gain/Loss (Income Statement, Gain or Loss); 外国通貨(がいこくつうか) — Foreign Currency (a denomination, not an account by itself).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Bad Debt Write-Off
 
-**Key term:** 貸倒損失(かしだおれそんしつ) — Bad Debt Loss (Income Statement, Expense).
+**Key terms:** 貸倒損失(かしだおれそんしつ) — Bad Debt Loss (Income Statement, Expense); 貸倒引当金(かしだおれひきあてきん) — Allowance for Doubtful Accounts (Balance Sheet, contra-Asset).
 
 ## Core Concept
 

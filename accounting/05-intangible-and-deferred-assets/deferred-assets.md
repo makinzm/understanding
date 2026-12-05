@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Deferred Assets
 
-**Key term:** 繰延資産(くりえんしさん) — Deferred Assets (Balance Sheet, Asset — e.g. 創立費, Organization Costs).
+**Key terms:** 繰延資産(くりえんしさん) — Deferred Assets (Balance Sheet, Asset, general category); 創立費(そうりつひ) — Organization Costs (Balance Sheet, Asset); 開業費(かいぎょうひ) — Pre-Opening Costs (Balance Sheet, Asset); 株式交付費(かぶしきこうふひ) — Stock Issuance Costs (Balance Sheet, Asset).
 
 ## Core Concept
 

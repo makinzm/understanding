@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Provisions Overview
 
-**Key term:** 引当金(ひきあてきん) — Provision (Balance Sheet, Liability or contra-asset, depending on the specific provision).
+**Key terms:** 引当金(ひきあてきん) — Provision (Balance Sheet, Liability or contra-asset, depending on the specific provision); 製品保証引当金(せいひんほしょうひきあてきん) — Warranty Provision (Balance Sheet, Liability).
 
 ## Core Concept
 

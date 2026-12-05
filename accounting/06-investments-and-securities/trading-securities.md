@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Trading Securities
 
-**Key term:** 売買目的有価証券(ばいばいもくてきゆうかしょうけん) — Trading Securities (Balance Sheet, Asset; remeasured through Income Statement).
+**Key terms:** 売買目的有価証券(ばいばいもくてきゆうかしょうけん) — Trading Securities (Balance Sheet, Asset; remeasured through Income Statement); 評価損益(ひょうかそんえき) — Unrealized Valuation Gain/Loss (Income Statement, Gain or Loss, for trading securities).
 
 ## Core Concept
 

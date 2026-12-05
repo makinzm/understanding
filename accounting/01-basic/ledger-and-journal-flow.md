@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Journal-to-Ledger Flow
 
-**Key terms:** 仕訳(しわけ) — Journalize (procedure, not a Balance Sheet/Income Statement account); 転記(てんき) — Posting (procedure); 総勘定元帳(そうかんじょうもとちょう) — General Ledger (bookkeeping record, not itself an account category).
+**Key terms:** 仕訳(しわけ) — Journalize (procedure, not a Balance Sheet/Income Statement account); 転記(てんき) — Posting (procedure); 総勘定元帳(そうかんじょうもとちょう) — General Ledger (bookkeeping record, not an account); 仕訳帳(しわけちょう) — General Journal (bookkeeping record, not an account); 元帳(もとちょう) — Ledger, shorthand for 総勘定元帳 (bookkeeping record, not an account); 試算表(しさんひょう) — Trial Balance (a control report, not an account).
 
 ## Core Concept
 

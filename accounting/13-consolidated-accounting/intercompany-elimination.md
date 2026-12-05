@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Intercompany Elimination
 
-**Key term:** 未実現利益(みじつげんりえき) — Unrealized Profit (a consolidation-adjustment concept, not an account; reduces consolidated Income Statement profit and Balance Sheet inventory).
+**Key terms:** 未実現利益(みじつげんりえき) — Unrealized Profit (a consolidation-adjustment concept, not an account; reduces consolidated Income Statement profit and Balance Sheet inventory); 内部取引(ないぶとりひき) — Intercompany Transaction (a transaction type, not an account by itself).
 
 ## Core Concept
 

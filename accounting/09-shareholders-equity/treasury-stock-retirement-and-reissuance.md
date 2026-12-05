@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Treasury Stock Retirement and Reissuance
 
-**Key terms:** 自己株式(じこかぶしき) — Treasury Stock (Balance Sheet, contra-Equity); その他資本剰余金(そのたしほんじょうよきん) — Other Capital Surplus (Balance Sheet, Equity).
+**Key terms:** 自己株式(じこかぶしき) — Treasury Stock (Balance Sheet, contra-Equity); その他資本剰余金(そのたしほんじょうよきん) — Other Capital Surplus (Balance Sheet, Equity); 消却(しょうきゃく) — Retirement (procedure, not a Balance Sheet account); 再発行(さいはっこう) / 売却(ばいきゃく) — Reissuance / Sale (procedure, not a Balance Sheet account).
 
 ## Core Concept
 

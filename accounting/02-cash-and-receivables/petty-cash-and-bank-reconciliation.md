@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Petty Cash and Bank Reconciliation
 
-**Key terms:** 小口現金(こぐちげんきん) — Petty Cash (Balance Sheet, Asset); 銀行勘定調整表(ぎんこうかんじょうちょうせいひょう) — Bank Reconciliation Statement (a control report, not an account).
+**Key terms:** 小口現金(こぐちげんきん) — Petty Cash (Balance Sheet, Asset); 銀行勘定調整表(ぎんこうかんじょうちょうせいひょう) — Bank Reconciliation Statement (a control report, not an account); 未取立預金(みとりたてよきん) — Deposits in Transit (a reconciling item, not an account).
 
 ## Core Concept
 

@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Corporate Income Tax
 
-**Key term:** 法人税等(ほうじんぜいとう) — Corporate Income Tax Expense (Income Statement, Expense; also Balance Sheet Liability for 未払法人税等, Corporate Tax Payable).
+**Key terms:** 法人税等(ほうじんぜいとう) — Corporate Income Tax Expense (Income Statement, Expense; also Balance Sheet Liability for 未払法人税等, Corporate Tax Payable); 中間納付(ちゅうかんのうふ) — Interim Tax Payment (a procedure, not an account by itself).
 
 ## Core Concept
 

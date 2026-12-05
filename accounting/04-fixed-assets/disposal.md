@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Fixed Asset Disposal
 
-**Key terms:** 固定資産売却益(こていしさんばいきゃくえき) — Gain on Disposal of Fixed Assets (Income Statement, Gain); 固定資産売却損(こていしさんばいきゃくそん) — Loss on Disposal of Fixed Assets (Income Statement, Loss).
+**Key terms:** 固定資産売却益(こていしさんばいきゃくえき) — Gain on Disposal of Fixed Assets (Income Statement, Gain); 固定資産売却損(こていしさんばいきゃくそん) — Loss on Disposal of Fixed Assets (Income Statement, Loss); 固定資産売却(こていしさんばいきゃく) — Disposal by Sale (a transaction type, not an account); 固定資産除却(こていしさんじょきゃく) — Disposal by Scrapping (a transaction type, not an account).
 
 ## Core Concept
 

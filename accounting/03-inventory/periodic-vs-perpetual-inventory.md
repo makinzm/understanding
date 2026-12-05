@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Periodic vs. Perpetual Inventory
 
+**Key terms (beyond the Key Accounts table below):** 三分法(さんぶんぽう) — Three-Division (Periodic) Method (a bookkeeping method, not an account); 売上原価(うりあげげんか) — Cost of Goods Sold (Income Statement, Expense); 棚卸資産(たなおろししさん) — Inventory (Balance Sheet, Asset — the general term for 繰越商品).
+
 ## Core Concept
 
 Under the periodic method (三分法(さんぶんぽう), "three-division method"), purchases and sales are recorded in separate Purchases and Sales accounts during the period, and Cost of Goods Sold (売上原価(うりあげげんか)) is only calculated once, at period-end, from a physical count of ending inventory (棚卸資産(たなおろししさん)). Under the perpetual method, every sale immediately updates both a Sales account and a Cost of Goods Sold/Inventory account, so the inventory balance is always current without waiting for a physical count. IFRS/US GAAP permit both approaches; the perpetual method is more common where point-of-sale systems automate it, while the periodic (three-division) method is the one Nissho Boki 2nd Grade problems default to unless stated otherwise.

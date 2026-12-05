@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Notes Receivable
 
-**Key term:** 受取手形(うけとりてがた) — Notes Receivable (Balance Sheet, Asset).
+**Key terms:** 受取手形(うけとりてがた) — Notes Receivable (Balance Sheet, Asset); 売掛金(うりかけきん) — Accounts Receivable (Balance Sheet, Asset).
 
 ## Core Concept
 

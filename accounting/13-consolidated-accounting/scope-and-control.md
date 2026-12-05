@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Consolidation Scope and Control
 
-**Key term:** 連結財務諸表(れんけつざいむしょひょう) — Consolidated Financial Statements (a reporting output, not an account).
+**Key terms:** 連結財務諸表(れんけつざいむしょひょう) — Consolidated Financial Statements (a reporting output, not an account); 連結会計(れんけつかいけい) — Consolidated Accounting (a reporting framework, not an account); 親会社(おやがいしゃ) — Parent Company (an entity role, not an account); 子会社(こがいしゃ) — Subsidiary (an entity role, not an account); 支配(しはい) — Control (a classification criterion, not an account).
 
 ## Core Concept
 

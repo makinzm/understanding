@@ -6,7 +6,7 @@
 
 # Nissho Boki 2nd Grade: Fixed Asset Impairment
 
-**Key term:** 減損損失(げんそんそんしつ) — Impairment Loss (Income Statement, Loss).
+**Key terms:** 減損損失(げんそんそんしつ) — Impairment Loss (Income Statement, Loss); 減損(げんそん) — Impairment (a write-down event, not an account by itself).
 
 ## Core Concept
 
