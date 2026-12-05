@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Core Bookkeeping Terminology
 
+**Key terms (beyond the Key Accounts table below):** 借方(かりかた) — Debit (bookkeeping convention, not an account); 貸方(かしかた) — Credit (bookkeeping convention, not an account); 工業簿記(こうぎょうぼき) — Industrial/Cost Bookkeeping (a bookkeeping branch, not an account); 株式会社(かぶしきがいしゃ) — Stock Company (a legal entity type, not an account).
+
 ## Core Concept
 
 Nissho Boki 2nd Grade (日商簿記2級(にっしょうぼきにきゅう)) extends 3rd Grade's single-company bookkeeping into corporate accounting for a stock company (株式会社(かぶしきがいしゃ)) and introduces manufacturing cost accounting (工業簿記(こうぎょうぼき)). Every transaction is still recorded twice, as a debit (借方(かりかた)) and a credit (貸方(かしかた)) of equal value, so the fundamental equation holds: Assets = Liabilities + Net Assets. This identity is the same one used under IFRS and US GAAP (international standards), but Japanese statutory statements label the Assets-minus-Liabilities section 純資産(じゅんしさん) ("Net Assets"), where IFRS and US GAAP call the equivalent section "Equity" — the arithmetic is identical, only the standard term differs, so a literal translation can mislead a reader trained on international standards.
