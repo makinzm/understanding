@@ -4,7 +4,7 @@
 - Scope: Nissho Boki (日商簿記(にっしょうぼき)) 2nd Grade, the certification run by the Japan Chamber of Commerce and Industry (日本商工会議所(にほんしょうこうかいぎしょ)) — distinct from Zenkei Boki (全経簿記(ぜんけいぼき)) or Zensho Boki (全商簿記(ぜんしょうぼき)), which have different syllabi.
 - Source status: Unverified / general knowledge. This document is written from general, background knowledge of the Nissho Boki 2nd Grade curriculum as commonly taught; the official JCCI syllabus document and specific textbooks were not fetched or checked against in this session, and no single text is quoted verbatim.
 
-# Boki 2nd Grade: Core Bookkeeping Terminology
+# Nissho Boki 2nd Grade: Core Bookkeeping Terminology
 
 ## Core Concept
 

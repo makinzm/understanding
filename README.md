@@ -9,7 +9,7 @@ This repository describe what I understand about various topics in computer scie
 - [`foods/`](foods/README.md) — Food culture
 - [`dance/`](dance/README.md) — Street dance fundamentals, by genre
 - [`chess/`](chess/README.md) — Chess opening and endgame strategy (no piece-movement rules)
-- [`accounting/`](accounting/README.md) — Boki (Japanese bookkeeping certification) study notes, by topic
+- [`accounting/`](accounting/README.md) — Nissho Boki (Japanese bookkeeping certification) study notes, by topic
 
 ## DoD
 
