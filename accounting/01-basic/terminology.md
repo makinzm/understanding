@@ -24,12 +24,12 @@ Nissho Boki 2nd Grade (日商簿記2級(にっしょうぼきにきゅう)) exte
 
 A purchase of office supplies for cash is recorded as a debit to the expense account and a credit to cash, keeping the entry balanced:
 
-```
-(Dr) 消耗品費(しょうもうひんひ) Supplies Expense    10,000
-    (Cr) 現金(げんきん) Cash                            10,000
-```
+| Account | Debit | Credit |
+|---|---|---|
+| 消耗品費(しょうもうひんひ) Supplies Expense | 10,000 | |
+| 現金(げんきん) Cash | | 10,000 |
 
-The debit total must equal the credit total; this is checked by summing both columns before posting, never assumed.
+The debit column total must equal the credit column total; this is checked by summing both columns before posting, never assumed.
 
 ## Applicability
 
