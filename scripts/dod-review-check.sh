@@ -32,7 +32,7 @@ fi
 # reviewable deliverable.
 deliverable_files=$(grep -oE '"name":"(Write|Edit)","input":\{"file_path":"[^"]*\.md"' "$transcript_path" 2>/dev/null \
     | sed -E 's/.*"file_path":"([^"]*)"/\1/' \
-    | grep -E '/(machine-learning|software-engineering|foods|dance|chess)/' \
+    | grep -E '/(machine-learning|software-engineering|foods|dance|chess|accounting)/' \
     | sort -u || true)
 
 if [ -z "$deliverable_files" ]; then
@@ -47,6 +47,7 @@ while IFS= read -r f; do
         */machine-learning/*) dirscope="machine-learning" ;;
         */dance/*) dirscope="dance" ;;
         */chess/*) dirscope="chess" ;;
+        */accounting/*) dirscope="accounting" ;;
         *) dirscope="" ;;  # software-engineering, foods -> common scope only
     esac
     required_scopes="$required_scopes common $dirscope"

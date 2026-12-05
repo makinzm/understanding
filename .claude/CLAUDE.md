@@ -11,6 +11,7 @@ A personal knowledge repository documenting understanding of topics in computer 
 - `foods/` - Food culture documentation (currently Japanese seasonal foods)
 - `dance/` - Street dance fundamentals, organized by genre (`genre/<Name>/basic-steps.md`)
 - `chess/` - Chess strategy fundamentals (no piece-movement rules), organized by game phase (`opening/`, `ending/`)
+- `accounting/` - Nissho Boki (Japanese bookkeeping certification) study notes, organized by numbered topic directory (e.g. `01-basic/terminology.md`)
 - `dod/` - Definition of Done guidelines (English and Japanese); `deliverables-dod.json` is the source of truth, see "Document Factory" below
 - `scripts/` - Utility shell scripts, including the Document Factory generator (`sync-dod-skills.py`) and its Stop hook (`dod-review-check.sh`)
 - `.github/` - PR template
@@ -90,6 +91,13 @@ Chess documents (`chess/`) must additionally:
 - Explain why each principle/technique works, not only its name
 - State which broader category each named concept belongs to
 - Stay within the directory's declared game phase (no middlegame content in `opening/`/`ending/`)
+
+Accounting documents (`accounting/`) must additionally:
+- Cover exactly one topic
+- Keep the prose body to ~100-300 words, with 3-5 `##` section headings
+- Give every Japanese term with kanji + hiragana furigana (e.g. 資産(しさん)) plus its English equivalent and category
+- Keep any journal entry balanced (debits = credits) with correct debit/credit sides per account
+- Name the IFRS/US GAAP equivalent of a Japanese term where one exists, flagging differences rather than a literal translation
 
 ### PR Workflow
 
