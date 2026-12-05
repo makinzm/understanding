@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Fixed Asset Disposal
 
+**Key terms:** 固定資産売却益(こていしさんばいきゃくえき) — Gain on Disposal of Fixed Assets (Income Statement, Gain); 固定資産売却損(こていしさんばいきゃくそん) — Loss on Disposal of Fixed Assets (Income Statement, Loss).
+
 ## Core Concept
 
 Disposing of a fixed asset — whether by sale (固定資産売却(こていしさんばいきゃく)) or scrapping with no proceeds (固定資産除却(こていしさんじょきゃく)) — requires removing both the asset's original cost and its accumulated depreciation from the books, first bringing depreciation up to date through the disposal date. The difference between any cash received and the asset's remaining book value (cost minus accumulated depreciation) is recognized as a gain or loss on disposal, not adjusted into the asset's historical cost. Both IFRS and US GAAP require the same gain/loss-on-derecognition treatment when a fixed asset leaves the books.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Journal-to-Ledger Flow
 
+**Key terms:** 仕訳(しわけ) — Journalize (procedure, not a Balance Sheet/Income Statement account); 転記(てんき) — Posting (procedure); 総勘定元帳(そうかんじょうもとちょう) — General Ledger (bookkeeping record, not itself an account category).
+
 ## Core Concept
 
 Every transaction first enters the general journal (仕訳帳(しわけちょう)) as a journal entry (仕訳(しわけ)), then is posted (転記(てんき)) to the general ledger (総勘定元帳(そうかんじょうもとちょう)), where each account keeps its own running balance. This journalize-then-post sequence is the backbone of double-entry bookkeeping under Nissho Boki and under IFRS/US GAAP alike — posting mechanics are a bookkeeping technique, not a reporting standard, so no international-standard distinction applies here. Nissho Boki 2nd Grade assumes this flow is already fluent from 3rd Grade and builds corporate-specific accounts (bonds, consolidated entries, cost accounts) on top of it without re-teaching it.

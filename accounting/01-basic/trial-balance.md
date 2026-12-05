@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Trial Balance
 
+**Key term:** 試算表(しさんひょう) — Trial Balance (a control report, not itself a Balance Sheet/Income Statement account).
+
 ## Core Concept
 
 A trial balance (試算表(しさんひょう)) lists every ledger account's balance in one table, with debit balances in one column and credit balances in another, to confirm that total debits equal total credits before financial statements are drawn up. If the two column totals disagree, a posting error exists somewhere and must be found before proceeding; if they agree, it only proves the books are arithmetically balanced, not that every entry was recorded to the correct account — balancing is a necessary, not sufficient, check. The same balance-check logic is used under IFRS/US GAAP bookkeeping, since it is a mechanical control, not a disclosure requirement that differs by standard.

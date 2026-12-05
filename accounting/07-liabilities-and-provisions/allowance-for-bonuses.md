@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Allowance for Bonuses
 
+**Key term:** 賞与引当金(しょうよひきあてきん) — Allowance for Bonuses (Balance Sheet, Liability).
+
 ## Core Concept
 
 The allowance for bonuses (賞与引当金(しょうよひきあてきん)) accrues the portion of employees' next bonus payment that is attributable to work already performed during the current fiscal period, even though the bonus itself will not actually be paid until a later period. This is a straightforward application of the matching principle: if an employee's bonus partly reflects performance in the period just ending, that portion of the expense belongs in this period's income statement, not the period when cash is actually disbursed. IFRS and US GAAP require the same accrual for employee benefits earned but not yet paid — this is ordinary accrual accounting, not a Japan-specific provision.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Subsidiary and Affiliate Shares
 
+**Key terms:** 子会社株式(こがいしゃかぶしき) — Subsidiary Shares (Balance Sheet, Asset; at cost, never remeasured); 関連会社株式(かんれんがいしゃかぶしき) — Affiliate Shares (Balance Sheet, Asset; at cost, never remeasured).
+
 ## Core Concept
 
 Shares held specifically to control (subsidiary shares, 子会社株式(こがいしゃかぶしき)) or significantly influence (affiliate/associate shares, 関連会社株式(かんれんがいしゃかぶしき)) another company are recorded at acquisition cost and — unlike trading or available-for-sale securities — are NOT remeasured to fair value at period-end at all, because the holding purpose is control/influence, not an investment return driven by market price movement. The reasoning: fair-value swings in a company you control are not realized gains or losses in any meaningful sense for the holder's own standalone financial statements. At the consolidated level, affiliate shares typically instead use the equity method (covered separately in this curriculum's consolidated-accounting category), while subsidiary shares are eliminated entirely on consolidation. IFRS/US GAAP apply the same at-cost, no-remeasurement treatment to controlling/significant-influence equity investments in standalone (non-consolidated) statements.

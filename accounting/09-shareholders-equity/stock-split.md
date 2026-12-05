@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Stock Split
 
+**Key term:** 株式分割(かぶしきぶんかつ) — Stock Split (a memorandum-only equity event, not an account; no Balance Sheet/Income Statement account is affected).
+
 ## Core Concept
 
 A stock split (株式分割(かぶしきぶんかつ)) increases the number of outstanding shares by a fixed ratio (e.g. 2-for-1) without changing total shareholders' equity at all — no journal entry is required, because no cash, asset, or liability moves and no equity account's balance changes. The only effect is that each existing share now represents a smaller fraction of the company, so the number of shares outstanding is updated in the company's share register, not in the general ledger. This is the one shareholders'-equity topic in this directory with literally no journal entry, which is itself the point Nissho Boki 2nd Grade tests: recognizing that a stock split is a memorandum-only event under both Nissho Boki and IFRS/US GAAP alike.

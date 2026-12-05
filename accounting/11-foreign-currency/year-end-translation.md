@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Year-End Foreign Currency Translation
 
+**Key term:** 外貨換算(がいかかんさん) — Foreign Currency Translation (a procedure, not an account; produces Income Statement 為替差損, Foreign Exchange Loss).
+
 ## Core Concept
 
 At period-end, foreign-currency monetary items still outstanding (receivables, payables, cash) are retranslated (外貨換算(がいかかんさん)) from the transaction-date rate to the period-end rate, with the resulting difference recognized as a foreign exchange gain or loss — even though no cash has actually moved yet. Non-monetary items (e.g. inventory already recorded in yen) are not retranslated again. This retranslate-monetary-items-only rule matches IFRS/US GAAP's identical distinction between monetary and non-monetary items for period-end foreign-currency remeasurement.

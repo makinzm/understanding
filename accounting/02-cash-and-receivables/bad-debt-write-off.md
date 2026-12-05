@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Bad Debt Write-Off
 
+**Key term:** 貸倒損失(かしだおれそんしつ) — Bad Debt Loss (Income Statement, Expense).
+
 ## Core Concept
 
 When a specific customer's receivable is actually confirmed uncollectible (e.g. bankruptcy), the company writes it off (貸倒損失(かしだおれそんしつ)) by removing the receivable from the books. If an allowance for doubtful accounts (貸倒引当金(かしだおれひきあてきん)) already exists with enough balance, the write-off is absorbed against that allowance with no new expense; only the excess, if the specific loss exceeds the existing allowance, hits Bad Debt Loss (貸倒損失) directly. This two-tier treatment — allowance first, direct loss only for the excess — is the key distinction from the allowance-estimation topic, and is a common source of calculation errors if the allowance balance is not checked first.

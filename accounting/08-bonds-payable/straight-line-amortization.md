@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Straight-Line Amortization of Bonds
 
+**Key term:** 社債利息(しゃさいりそく) — Bond Interest Expense (Income Statement, Expense).
+
 ## Core Concept
 
 The straight-line method amortizes a bond's discount or premium in equal installments over the bond's remaining life, regardless of the changing carrying amount — simpler to compute than the effective-interest method, but producing a constant total interest expense each period rather than one that grows or shrinks as the carrying amount moves toward face value. Nissho Boki 2nd Grade problems default to straight-line amortization unless effective-interest is explicitly specified, since it is the more commonly tested variant at this level. IFRS and US GAAP permit straight-line amortization only as an acceptable approximation when it does not differ materially from the effective-interest result; it is not the conceptually preferred method under either standard.

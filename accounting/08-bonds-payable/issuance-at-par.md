@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Bonds Payable — Issuance at Par
 
+**Key term:** 社債(しゃさい) — Bonds Payable (Balance Sheet, Liability).
+
 ## Core Concept
 
 Bonds payable (社債(しゃさい)) are a long-term debt instrument a company issues to raise funds from many lenders at once, each receiving periodic interest and repayment of face value at maturity. When a bond is issued at par (平価発行(へいかはっこう)) — the issue price equals its face value — the accounting is the simplest case: cash received equals the liability recorded, with no discount or premium to amortize over the bond's life. This is the baseline case against which the discount-issuance and premium-issuance topics in this directory are compared, since in practice bonds are issued at par only when the stated coupon rate happens to match the market's required rate exactly.

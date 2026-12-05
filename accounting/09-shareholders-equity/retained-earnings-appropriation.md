@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Retained Earnings Appropriation
 
+**Key terms:** 繰越利益剰余金(くりこしりえきじょうよきん) — Retained Earnings (Balance Sheet, Equity); 利益準備金(りえきじゅんびきん) — Retained Earnings Legal Reserve (Balance Sheet, Equity).
+
 ## Core Concept
 
 Retained Earnings Carried Forward (繰越利益剰余金(くりこしりえきじょうよきん)) accumulates each period's profit (via the closing entries covered in 01-basic) and is then "appropriated" by shareholder resolution — split among dividends, a mandatory legal reserve transfer, and amounts simply carried forward unused. Japanese corporate law requires companies to transfer a portion of each dividend into a retained-earnings legal reserve (利益準備金(りえきじゅんびきん)) until that reserve plus the capital reserve together reach a statutory threshold (25% of Capital Stock), restricting that amount from being distributed as dividends in the future. This mandatory legal-reserve transfer is a Japan-specific statutory requirement; IFRS/US GAAP have no equivalent forced-reserve rule tied to dividend distributions.

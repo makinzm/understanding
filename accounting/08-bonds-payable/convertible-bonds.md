@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Convertible Bonds
 
+**Key term:** 転換社債(てんかんしゃさい) — Convertible Bonds (Balance Sheet, Liability — until converted into Equity).
+
 ## Core Concept
 
 A convertible bond (転換社債(てんかんしゃさい)) gives the holder the right to convert it into a fixed number of shares instead of receiving cash redemption, so it behaves as a bond until conversion (転換(てんかん)) but becomes equity the moment that right is exercised. On conversion, the bond's carrying amount (not its original face value, if amortization has already moved the carrying amount) is removed and reclassified into Capital Stock (and Capital Surplus, if a split between the two is required), with no gain or loss recognized on the conversion itself — the company simply exchanges a liability for equity at the liability's existing book value. IFRS/US GAAP conceptually treat conversion the same way for the common "book value method" (no gain/loss), though both frameworks also separately require splitting a convertible bond's proceeds into a debt component and an equity (conversion option) component at issuance — a refinement Nissho Boki 2nd Grade problems typically simplify away.

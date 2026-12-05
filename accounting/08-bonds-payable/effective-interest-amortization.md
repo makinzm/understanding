@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Effective-Interest Amortization of Bonds
 
+**Key term:** 利息法(りそくほう) — Effective-Interest Method (an amortization method, not an account; affects 社債利息, Bond Interest Expense, Income Statement).
+
 ## Core Concept
 
 The effective-interest method (利息法(りそくほう)) calculates each period's interest expense as a constant rate (the market rate at issuance) applied to the bond's current carrying amount, so interest expense changes every period as the carrying amount itself moves toward face value — larger in early periods for a discount bond (as the still-small carrying amount grows), smaller in early periods for a premium bond. The difference between this calculated interest expense and the actual cash coupon paid is exactly the period's discount or premium amortization. IFRS and US GAAP both require the effective-interest method as the conceptually preferred approach for amortizing bond discounts/premiums, treating straight-line (covered next in this directory) as acceptable only when the difference from effective-interest is immaterial.

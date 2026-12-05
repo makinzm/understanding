@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Deferred Tax Assets and Liabilities
 
+**Key terms:** 繰延税金資産(くりえんぜいきんしさん) — Deferred Tax Asset (Balance Sheet, Asset); 繰延税金負債(くりえんぜいきんふさい) — Deferred Tax Liability (Balance Sheet, Liability).
+
 ## Core Concept
 
 A deferred tax asset (繰延税金資産(くりえんぜいきんしさん)) arises when a temporary difference will reduce taxable income in a future period relative to book income (e.g. an expense booked now but deductible for tax only later), while a deferred tax liability (繰延税金負債(くりえんぜいきんふさい)) arises in the opposite case. Each is calculated by multiplying the temporary difference by the statutory effective tax rate (法定実効税率(ほうていじっこうぜいりつ)), and the offsetting entry adjusts income tax expense so that the reported tax expense matches book income rather than literal taxable income for the period. IFRS and US GAAP calculate deferred tax assets/liabilities using the identical temporary-difference-times-tax-rate formula, though US GAAP in particular requires a valuation allowance assessment for deferred tax assets that Nissho Boki 2nd Grade does not test.

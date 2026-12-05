@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Straight-Line Depreciation
 
+**Key term:** 定額法(ていがくほう) — Straight-Line Method (a depreciation method, not an account; expense recorded via 減価償却費, Income Statement Expense).
+
 ## Core Concept
 
 The straight-line method (定額法(ていがくほう)) spreads a fixed asset's depreciable cost (acquisition cost minus residual value) evenly across its useful life, so depreciation expense is the same fixed amount every period regardless of the asset's actual usage pattern. This is the simplest and most common method under both Nissho Boki and IFRS/US GAAP, and is often the default assumption when a problem does not specify another method. Depreciation is recorded indirectly, through an accumulated depreciation (固定資産減価償却累計額(こていしさんげんかしょうきゃくるいけいがく)) contra-asset account, so the original acquisition cost stays visible on the books rather than being reduced directly.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: FIFO Inventory Valuation
 
+**Key term:** 先入先出法(さきいれさきだしほう) — First-In, First-Out Method (a cost-flow assumption, not an account; affects Income Statement COGS and Balance Sheet inventory valuation).
+
 ## Core Concept
 
 The First-In, First-Out method (先入先出法(さきいれさきだしほう)) assumes the oldest purchased units are sold first, so ending inventory is valued at the most recent purchase costs while Cost of Goods Sold reflects the oldest costs. In a period of rising prices this tends to report a lower Cost of Goods Sold and higher ending inventory value than cost methods that mix older and newer costs together. FIFO is permitted under both IFRS and US GAAP, unlike LIFO (last-in, first-out), which IFRS prohibits — a difference worth flagging since a reader coming from a US GAAP background may expect LIFO to also be an option here, but Nissho Boki problems do not test LIFO at all.

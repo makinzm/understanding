@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Inventory Shortage and Write-Down Losses
 
+**Key terms:** 棚卸減耗損(たなおろしげんもうそん) — Inventory Shrinkage Loss (Income Statement, Expense/Loss); 商品評価損(しょうひんひょうかそん) — Inventory Write-Down Loss (Income Statement, Expense/Loss).
+
 ## Core Concept
 
 Two distinct inventory losses can appear at period-end and are easy to confuse: a shrinkage loss (棚卸減耗損(たなおろしげんもうそん)) arises when the physical count is lower than the book quantity (theft, breakage, measurement error), while a write-down loss (商品評価損(しょうひんひょうかそん)) arises when the physical quantity is correct but its per-unit market value has fallen below cost. Shrinkage is a quantity problem; write-down is a value problem — a single period-end adjustment can involve both at once, and Nissho Boki 2nd Grade problems commonly require splitting a single inventory shortfall into its shrinkage and write-down components before journalizing.

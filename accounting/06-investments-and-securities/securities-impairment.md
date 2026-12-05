@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Securities Impairment
 
+**Key term:** 子会社株式評価損(こがいしゃかぶしきひょうかそん) — Loss on Valuation of Subsidiary Shares (Income Statement, Loss).
+
 ## Core Concept
 
 When a security's fair value — or, for an unlisted subsidiary/affiliate share, its net asset value — has fallen significantly and is not expected to recover, the security is written down (強制評価減(きょうせいひょうかげん), "forced valuation reduction") and the loss is recognized through the income statement, regardless of which of the four securities categories the security belongs to. This overrides the normal category-specific rule: even subsidiary/affiliate shares, which are otherwise never remeasured, must still be impaired if their value has dropped sharply and permanently, because impairment is a loss-recognition principle separate from routine fair-value remeasurement. IFRS/US GAAP apply a similar "even cost-measured or amortized-cost investments must be impaired if there is objective evidence of a significant, non-recoverable decline" principle.

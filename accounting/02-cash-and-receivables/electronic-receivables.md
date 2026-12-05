@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Electronic Receivables and Payables
 
+**Key terms:** 電子記録債権(でんしきろくさいけん) — Electronic Receivables (Balance Sheet, Asset); 電子記録債務(でんしきろくさいむ) — Electronic Payables (Balance Sheet, Liability).
+
 ## Core Concept
 
 Electronic receivables (電子記録債権(でんしきろくさいけん), often shortened to でんさい, densai) and electronic payables (電子記録債務(でんしきろくさいむ)) replace paper notes receivable/payable with a claim recorded electronically on a designated clearing system, removing physical handling risk (loss, forgery) while keeping the same legal force as a promissory note. Economically they behave like notes receivable/payable — a formal claim settled on a specific date — so the accounting mirrors notes receivable/payable accounting, just under different account names. This is a Japan-specific payment-infrastructure development rather than an IFRS/US GAAP distinction; those standards would simply classify the underlying claim as a receivable or payable regardless of whether it is paper-based or electronic.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Operating Lease Accounting (Lessee)
 
+**Key term:** 支払リース料(しはらいリースりょう) — Lease (Rent) Expense (Income Statement, Expense).
+
 ## Core Concept
 
 Under an operating lease (オペレーティング・リース), the lessee simply expenses each lease payment as rent expense when incurred, with no lease asset or lease liability ever appearing on the balance sheet — a far simpler treatment than the finance-lease capitalization approach covered elsewhere in this directory. As noted in `finance-vs-operating-lease.md`, this off-balance-sheet treatment of operating leases is specifically what current IFRS 16 eliminated for lessees internationally (requiring capitalization of virtually all leases); Nissho Boki 2nd Grade's exam treatment still reflects the older, pre-IFRS-16-style distinction.

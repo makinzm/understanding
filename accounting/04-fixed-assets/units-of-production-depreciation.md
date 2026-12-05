@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Units-of-Production Depreciation
 
+**Key term:** 生産高比例法(せいさんだかひれいほう) — Units-of-Production Method (a depreciation method, not an account; expense recorded via 減価償却費, Income Statement Expense).
+
 ## Core Concept
 
 The units-of-production method (生産高比例法(せいさんだかひれいほう)) ties depreciation expense directly to actual usage (e.g. kilometers driven, units produced, hours operated) rather than to the passage of time, so an idle asset in a given period is depreciated by zero for that period while a heavily-used one depreciates more. This fits assets whose wear is driven by use rather than age — the classic Nissho Boki example is a vehicle depreciated by distance driven. IFRS and US GAAP both recognize units-of-production as an acceptable depreciation method when usage, not time, best reflects the pattern of economic benefit consumption.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Finance Lease vs. Operating Lease
 
+**Key terms:** リース資産(リースしさん) — Lease Asset (Balance Sheet, Asset, finance lease only); リース債務(リースさいむ) — Lease Liability (Balance Sheet, Liability, finance lease only).
+
 ## Core Concept
 
 A lease transaction (リース取引(リースとりひき)) is classified as a finance lease (ファイナンス・リース) when it is non-cancellable and transfers substantially all the economic risks and rewards of ownership to the lessee (tested by criteria such as whether ownership transfers at the end, or whether the lease covers most of the asset's useful life) — in which case the lessee capitalizes a lease asset and lease liability, much like financing a purchase. Any lease that does not meet these criteria is an operating lease (オペレーティング・リース), where the lessee simply expenses rent as incurred with no asset or liability recognized. Here, Nissho Boki 2nd Grade's traditional lessee treatment actually DIFFERS from current IFRS 16, which now requires lessees to capitalize nearly all leases (operating leases included) as a right-of-use asset and lease liability — a significant, worth-flagging divergence, since a reader familiar with modern IFRS might wrongly assume operating leases are also capitalized under Nissho Boki's simplified exam treatment.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Intangible Fixed Assets Overview
 
+**Key term:** 無形固定資産(むけいこていしさん) — Intangible Fixed Assets (Balance Sheet, Asset).
+
 ## Core Concept
 
 Intangible fixed assets (無形固定資産(むけいこていしさん)) are long-lived assets with no physical substance — patent rights (特許権(とっきょけん)), trademark rights (商標権(しょうひょうけん)), and goodwill chief among them — but which are still capitalized and amortized over their useful life much like tangible fixed assets are depreciated. A key mechanical difference from tangible assets: intangible assets are usually amortized by directly reducing the asset account itself, without a separate accumulated-amortization contra-asset account, so the balance sheet shows the intangible asset already net of amortization. IFRS and US GAAP both capitalize purchased intangibles at cost and amortize those with a finite useful life, though IFRS/US GAAP treatment of internally-generated intangibles and of indefinite-life intangibles (no scheduled amortization, tested for impairment instead) differs from this simpler Nissho Boki treatment.

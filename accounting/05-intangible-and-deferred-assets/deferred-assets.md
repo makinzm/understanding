@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Deferred Assets
 
+**Key term:** 繰延資産(くりえんしさん) — Deferred Assets (Balance Sheet, Asset — e.g. 創立費, Organization Costs).
+
 ## Core Concept
 
 Deferred assets (繰延資産(くりえんしさん)) are a Japan-specific accounting category: costs that have already been paid in cash and have no remaining physical or legal substance, yet are allowed to be capitalized and amortized over a few years rather than expensed immediately, because the expenditure is expected to benefit future periods (e.g. organization costs when founding a company). Common examples are organization costs (創立費(そうりつひ)), pre-opening costs (開業費(かいぎょうひ)), and stock issuance costs (株式交付費(かぶしきこうふひ)). This category has no direct IFRS/US GAAP equivalent — both of those frameworks would simply expense most of these costs as incurred, since they do not meet the definition of an asset (no future economic benefit that can be reliably separated); Nissho Boki's deferred-asset treatment is a conservative exception unique to Japanese corporate accounting practice, not an international norm.

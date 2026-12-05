@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Finance Lease Accounting (Lessee)
 
+**Key terms:** リース資産(リースしさん) — Lease Asset (Balance Sheet, Asset); リース債務(リースさいむ) — Lease Liability (Balance Sheet, Liability).
+
 ## Core Concept
 
 Once a lease is classified as a finance lease (per `finance-vs-operating-lease.md`), the lessee records a Lease Asset and Lease Liability at inception, then each period depreciates the lease asset like any other fixed asset and splits each lease payment between reducing the Lease Liability (principal) and Interest Expense — exactly like repaying an installment loan. This dual treatment (depreciation on the asset side, principal/interest split on the liability side) is the core computational skill this topic tests, and mirrors how IFRS/US GAAP account for a capitalized lease liability and right-of-use asset.

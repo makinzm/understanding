@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Bonds Payable — Issuance at a Premium
 
+**Key term:** 打歩発行(うちぶはっこう) — Issuance at a Premium (a bond-issuance scenario, not an account; affects 社債, Bonds Payable, Balance Sheet Liability).
+
 ## Core Concept
 
 A bond issued at a premium (打歩発行(うちぶはっこう)) sells for more than its face value, typically because its stated coupon rate exceeds the market's current required rate for similar risk, so investors pay extra up front to secure the above-market coupon. As with a discount issuance, the liability is recorded at the cash actually received; the premium is then gradually amortized DOWN toward face value over the bond's life — the mirror image of discount amortization, which moves UP toward face value. This is the least common of the three issuance scenarios in Nissho Boki exam problems, but tests the same amortized-cost logic in reverse, which is exactly why it is worth distinguishing clearly from the discount case rather than treating amortization direction as obvious.

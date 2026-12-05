@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Bond Redemption
 
+**Key term:** 社債償還益(しゃさいしょうかんえき) — Gain on Bond Redemption (Income Statement, Gain).
+
 ## Core Concept
 
 At maturity, a bond is redeemed (償還(しょうかん)) for exactly its face value, by which point amortization should have brought the carrying amount to equal face value, so no gain or loss arises. Before maturity, a company may also redeem bonds early by purchasing them back on the market (買入消却(かいいれしょうきゃく), "purchase and cancellation") — in this case the cash paid rarely equals the bond's current carrying amount, so a gain or loss on redemption is recognized for the difference. This early-redemption gain/loss is conceptually the same as a gain/loss on extinguishment of debt under IFRS/US GAAP: the liability is derecognized at its carrying amount, and anything paid above or below that amount hits the income statement.

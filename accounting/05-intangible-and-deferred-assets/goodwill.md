@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Goodwill
 
+**Key term:** のれん — Goodwill (Balance Sheet, Asset — intangible).
+
 ## Core Concept
 
 Goodwill (のれん, no standard kanji — written in hiragana) arises when a business is acquired for a price exceeding the fair value of its identifiable net assets (assets minus liabilities), representing value from reputation, customer relationships, or synergy that cannot be separately identified and recorded as its own asset. Under Nissho Boki (Japanese accounting practice), purchased goodwill is capitalized and amortized over a fixed period (commonly tested as 20 years or less); this differs sharply from IFRS and US GAAP, both of which do NOT amortize goodwill at all — instead testing it annually for impairment. This is one of the clearest international-standard divergences in the whole curriculum, not a minor labeling difference: a reader applying IFRS/US GAAP intuition to a Nissho Boki problem would wrongly skip the systematic amortization that Nissho Boki requires.

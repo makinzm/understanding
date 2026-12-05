@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Consumption Tax (Tax-Exclusive Method)
 
+**Key terms:** 仮払消費税(かりばらいしょうひぜい) — Consumption Tax Paid (Balance Sheet, Asset, suspense); 仮受消費税(かりうけしょうひぜい) — Consumption Tax Received (Balance Sheet, Liability, suspense).
+
 ## Core Concept
 
 Japan's consumption tax (消費税(しょうひぜい)) — a value-added tax conceptually similar to VAT/GST used internationally — is recorded under the tax-exclusive method using two suspense accounts: consumption tax paid on purchases (仮払消費税(かりばらいしょうひぜい), an asset) and consumption tax received on sales (仮受消費税(かりうけしょうひぜい), a liability). At period-end, the two are netted against each other; if tax received exceeds tax paid, the company owes the difference to the tax authority, and vice versa. This net-settlement mechanic is the same logic used for VAT/GST input-output netting internationally; consumption tax itself does not appear on the income statement at all under this method, since it is collected on the government's behalf, not company revenue or expense.

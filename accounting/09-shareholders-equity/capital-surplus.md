@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Capital Surplus
 
+**Key terms:** 資本準備金(しほんじゅんびきん) — Capital Reserve (Balance Sheet, Equity); その他資本剰余金(そのたしほんじょうよきん) — Other Capital Surplus (Balance Sheet, Equity).
+
 ## Core Concept
 
 Capital surplus splits into two sub-accounts: the capital reserve (資本準備金(しほんじゅんびきん)), a legally restricted portion set aside at share issuance (covered in `capital-stock-issuance.md`), and other capital surplus (その他資本剰余金(そのたしほんじょうよきん)), a less-restricted bucket that typically absorbs gains/losses from treasury-stock transactions. The key distinction from retained earnings: capital surplus arises from transactions WITH shareholders (issuing or reacquiring shares), not from the company's own operating profit, so it is kept conceptually separate even though both are equity. IFRS/US GAAP maintain the same conceptual separation between contributed capital (additional paid-in capital) and retained earnings, even though the specific Japanese sub-account structure (資本準備金 vs その他資本剰余金) is a local statutory distinction.

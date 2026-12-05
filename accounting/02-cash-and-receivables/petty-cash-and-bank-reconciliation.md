@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Petty Cash and Bank Reconciliation
 
+**Key terms:** 小口現金(こぐちげんきん) — Petty Cash (Balance Sheet, Asset); 銀行勘定調整表(ぎんこうかんじょうちょうせいひょう) — Bank Reconciliation Statement (a control report, not an account).
+
 ## Core Concept
 
 Petty cash (小口現金(こぐちげんきん)) is a small fund kept on-site for minor expenses that are impractical to pay by bank transfer; it is replenished periodically to a fixed amount (the imprest system) once receipts for spent cash are totaled. Separately, a bank reconciliation statement (銀行勘定調整表(ぎんこうかんじょうちょうせいひょう)) explains why a company's own cash-at-bank ledger balance differs from the bank statement balance on a given date — usually because of outstanding checks, deposits in transit, or bank fees the company has not yet recorded. Both are internal-control tools; IFRS/US GAAP expect the same reconciliation discipline, though neither standard prescribes the Japanese imprest-system label.

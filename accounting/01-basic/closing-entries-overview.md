@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Closing Entries Overview
 
+**Key term:** 損益(そんえき) — Income Summary (a temporary clearing account, not a permanent Balance Sheet/Income Statement account).
+
 ## Core Concept
 
 Closing entries (決算整理仕訳(けっさんせいりしわけ)) zero out every revenue and expense account into a temporary income-summary account (損益(そんえき)) at period-end, so the next period starts with revenue/expense balances at zero while balance-sheet accounts (assets, liabilities, equity) carry their balances forward unchanged. The net result in 損益 is then transferred into Retained Earnings (繰越利益剰余金(くりこしりえきじょうよきん)), recording the period's profit or loss as an equity change. IFRS/US GAAP bookkeeping performs the same zeroing-out mechanically (sometimes called "closing the books"), though neither standard mandates a specific account name like 損益 — that label is a Japanese bookkeeping convention, not an international requirement.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Dividends
 
+**Key term:** 未払配当金(みばらいはいとうきん) — Dividends Payable (Balance Sheet, Liability).
+
 ## Core Concept
 
 A cash dividend (配当(はいとう)) declared by shareholder resolution is recorded in two steps: at declaration, Retained Earnings is reduced and a Dividends Payable liability is recognized (bundled into the retained-earnings appropriation entry covered earlier in this directory); at actual payment, the liability is settled with cash. Dividends reduce retained earnings directly — they are never an expense on the income statement, since they are a distribution of already-earned profit to owners, not a cost of generating that profit. IFRS and US GAAP follow the identical declaration/payment two-step and the same rule that dividends never appear on the income statement.

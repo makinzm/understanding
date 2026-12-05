@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Notes Payable
 
+**Key term:** 支払手形(しはらいてがた) — Notes Payable (Balance Sheet, Liability).
+
 ## Core Concept
 
 A note payable (支払手形(しはらいてがた)) is the mirror image of a note receivable: a written, signed promise the company itself issues to pay a supplier a specific amount on a specific future date, instead of an ordinary Accounts Payable (買掛金(かいかけきん)) entry. It is a liability that is legally more formal than an open-account payable, and failing to pay it at maturity (手形の不渡り(てがたのふわたり), a dishonored note) carries more serious consequences than an ordinary late payment. IFRS/US GAAP treat the underlying obligation the same way as a payable or note payable liability; the note instrument itself is a legal form, not a difference in international accounting standards.

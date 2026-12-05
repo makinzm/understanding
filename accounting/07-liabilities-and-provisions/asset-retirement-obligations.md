@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Asset Retirement Obligations
 
+**Key term:** 資産除去債務(しさんじょきょさいむ) — Asset Retirement Obligation (Balance Sheet, Liability).
+
 ## Core Concept
 
 An asset retirement obligation (資産除去債務(しさんじょきょさいむ)) is the estimated present-value cost of a legally required future action to retire a fixed asset — for example, restoring leased land to its original condition when a lease ends. Unlike an ordinary provision expensed immediately, this obligation is recognized at acquisition by simultaneously increasing the related asset's book value by the same amount, so the retirement cost is depreciated over the asset's useful life rather than expensed all at once; the liability itself then accretes (increases) each period for the passage of time (discount unwinding) until the obligation is settled. IFRS (IAS 37/IFRIC 1) and US GAAP (ASC 410) both require this same capitalize-and-depreciate treatment for legally required asset retirement costs.

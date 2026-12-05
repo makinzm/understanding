@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Fixed Asset Acquisition Cost
 
+**Key term:** 取得原価(しゅとくげんか) — Acquisition Cost (Balance Sheet, Asset — the capitalized cost basis of a fixed asset such as 備品(びひん), Equipment).
+
 ## Core Concept
 
 A fixed asset's (固定資産(こていしさん)) acquisition cost (取得原価(しゅとくげんか)) includes the purchase price plus every cost necessary to bring the asset into usable condition — freight-in, installation, testing — but excludes costs that are unrelated to getting it ready for use, such as a parking fine incurred while transporting it. This matters because every later depreciation calculation starts from this capitalized total, so including or excluding a cost at acquisition changes depreciation expense for the asset's entire useful life, not just the current period. IFRS and US GAAP use the same "costs necessary to bring the asset to its intended use" capitalization principle, though the specific line items Nissho Boki problems test (e.g. 購入手数料(こうにゅうてすうりょう), purchase commission) are standard Japanese bookkeeping vocabulary rather than an international difference.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Accrual and Deferral Adjusting Entries
 
+**Key terms:** 未払費用(みばらいひよう) — Accrued Expense (Balance Sheet, Liability); 前払費用(まえばらいひよう) — Prepaid Expense (Balance Sheet, Asset).
+
 ## Core Concept
 
 At period-end, four adjusting entries align revenue/expense recognition with the period they actually belong to, regardless of when cash moves: accrued expenses (未払費用(みばらいひよう), incurred but not yet paid), accrued revenue (未収収益(みしゅうしゅうえき), earned but not yet received), prepaid expenses (前払費用(まえばらいひよう), paid but not yet incurred), and unearned revenue (前受収益(まえうけしゅうえき), received but not yet earned). Each creates a balance-sheet account (a payable/receivable) that reverses in the following period once cash actually moves. This accrual-basis matching is the same core principle IFRS and US GAAP both require; no international divergence exists here, since accrual accounting itself is the shared foundation of all three frameworks.

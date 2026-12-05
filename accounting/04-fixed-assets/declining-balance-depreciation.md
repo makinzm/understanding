@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Declining-Balance Depreciation
 
+**Key term:** 定率法(ていりつほう) — Declining-Balance Method (a depreciation method, not an account; expense recorded via 減価償却費, Income Statement Expense).
+
 ## Core Concept
 
 The declining-balance method (定率法(ていりつほう)) applies a fixed percentage rate each period to the asset's remaining book value (carrying amount), not to its original cost, so depreciation expense is largest in the early years and shrinks over time as the book value falls. This front-loaded pattern fits assets that lose usefulness or generate more revenue earlier in their life. Unlike straight-line, the depreciable base recalculates every period from the current book value, so a calculation error in one year compounds into every later year unless caught. IFRS and US GAAP both permit declining-balance depreciation as an accelerated method; the specific fixed rate is set differently by convention in each context.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Lower of Cost or Market (Inventory)
 
+**Key term:** 商品評価損(しょうひんひょうかそん) — Inventory Write-Down Loss (Income Statement, Expense/Loss).
+
 ## Core Concept
 
 The lower-of-cost-or-market rule (低価法(ていかほう)) requires inventory to be written down to its net realizable value (正味売却価額(しょうみばいきゃくかがく)) whenever that value has fallen below the inventory's original recorded cost, so the balance sheet never overstates an asset's recoverable value. This is a conservatism-driven exception to the normal historical-cost measurement otherwise used for inventory. IFRS and US GAAP both require a similar write-down, though US GAAP for most inventory compares cost to net realizable value directly (after a 2015 simplification) while IFRS also uses net realizable value — the specific wording Nissho Boki uses (低価法) maps to this shared "do not carry inventory above what it can actually be sold for" principle rather than to a Japan-only rule.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Trading Securities
 
+**Key term:** 売買目的有価証券(ばいばいもくてきゆうかしょうけん) — Trading Securities (Balance Sheet, Asset; remeasured through Income Statement).
+
 ## Core Concept
 
 Trading securities (売買目的有価証券(ばいばいもくてきゆうかしょうけん)) are stocks and bonds held specifically to profit from short-term price movements, so they are the one securities category always remeasured to fair value at period-end with the resulting unrealized gain or loss (評価損益(ひょうかそんえき)) flowing directly through the income statement — unlike held-to-maturity or available-for-sale securities, where unrealized changes are either not recognized or routed through equity instead of profit. This is the Nissho Boki category that most closely matches IFRS/US GAAP "fair value through profit or loss" securities: both frameworks recognize the same mark-to-market gain/loss treatment for securities held for trading purposes.

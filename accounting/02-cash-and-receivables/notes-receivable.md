@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Notes Receivable
 
+**Key term:** 受取手形(うけとりてがた) — Notes Receivable (Balance Sheet, Asset).
+
 ## Core Concept
 
 A note receivable (受取手形(うけとりてがた)) is a written, signed promise from a customer to pay a specific amount on a specific future date, used instead of a plain Accounts Receivable (売掛金(うりかけきん)) entry when the seller wants a more formal, legally enforceable claim — typically for larger or longer-term credit sales. Unlike an ordinary receivable, a note can also be endorsed (discounted) to a bank before maturity to receive cash early, at a discount. IFRS/US GAAP recognize the same underlying claim as a receivable or note receivable asset; the promissory-note instrument itself is a legal/banking mechanism common to many jurisdictions, not a Japan-specific concept, though its paper-based handling here follows Japanese commercial-code practice.

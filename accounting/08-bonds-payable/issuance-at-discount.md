@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Bonds Payable — Issuance at a Discount
 
+**Key term:** 割引発行(わりびきはっこう) — Issuance at a Discount (a bond-issuance scenario, not an account; affects 社債, Bonds Payable, Balance Sheet Liability).
+
 ## Core Concept
 
 A bond issued at a discount (割引発行(わりびきはっこう)) sells for less than its face value — typically because its stated coupon rate is below what the market currently requires for similar risk — so the company receives less cash up front than it must repay at maturity. Under Nissho Boki practice, the bond liability is recorded at the cash actually received (not grossed up to face value with a separate discount contra-account), and the discount is gradually amortized into the carrying amount over the bond's life, so the liability grows toward face value by maturity. This amortized-cost presentation matches how IFRS/US GAAP present bonds payable on the balance sheet (net carrying amount, not face value with a separate discount line), even though Japanese textbooks sometimes show the arithmetic differently.

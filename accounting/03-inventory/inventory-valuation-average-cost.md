@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Average Cost Inventory Valuation
 
+**Key terms:** 移動平均法(いどうへいきんほう) — Moving Average Method (cost-flow assumption, perpetual); 総平均法(そうへいきんほう) — Weighted Average Method (cost-flow assumption, periodic). Neither is itself a Balance Sheet/Income Statement account.
+
 ## Core Concept
 
 Average cost methods value both Cost of Goods Sold and ending inventory at a blended unit cost rather than tracking which specific batch was sold. The moving average method (移動平均法(いどうへいきんほう)) recalculates the average unit cost after every purchase, so it fits the perpetual (continuous-update) inventory method; the weighted average (periodic) method (総平均法(そうへいきんほう)) instead calculates one single average cost for the whole period, dividing total cost of (beginning inventory + purchases) by total units available, and fits the periodic method. Both are permitted under IFRS and US GAAP as alternatives to FIFO, smoothing out the effect of price fluctuations compared to FIFO's batch-by-batch tracking.

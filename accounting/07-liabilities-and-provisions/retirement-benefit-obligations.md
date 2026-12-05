@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Retirement Benefit Obligations
 
+**Key term:** 退職給付引当金(たいしょくきゅうふひきあてきん) — Retirement Benefit Obligation (Balance Sheet, Liability).
+
 ## Core Concept
 
 The retirement benefit obligation (退職給付引当金(たいしょくきゅうふひきあてきん)) accrues the employer's liability for retirement benefits employees have earned through service so far but have not yet been paid, built up gradually period by period rather than recognized only in the year an employee actually retires. Each period's expense is based on an actuarial estimate of benefits earned in that period (service cost) plus interest on the already-accrued obligation, simplified for exam purposes into a straightforward annual provision entry. IFRS (IAS 19) and US GAAP both require this same gradual accrual of a defined-benefit obligation over employees' service periods, though their detailed actuarial and discount-rate mechanics are considerably more elaborate than what Nissho Boki 2nd Grade tests.

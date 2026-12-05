@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Corporate Income Tax
 
+**Key term:** 法人税等(ほうじんぜいとう) — Corporate Income Tax Expense (Income Statement, Expense; also Balance Sheet Liability for 未払法人税等, Corporate Tax Payable).
+
 ## Core Concept
 
 Corporate income tax and related taxes (法人税等(ほうじんぜいとう), bundling corporate income tax, inhabitant tax, and enterprise tax together as one line item) are estimated and accrued at period-end based on taxable income, often after an interim payment (中間納付(ちゅうかんのうふ)) was already made partway through the year based on the prior year's tax. The year-end entry records the full tax expense for the period and nets off the interim payment already made, leaving either a payable (if the full tax exceeds the interim payment) or a refund receivable (if it does not). This accrual-based recognition of tax expense in the same period as the related income is the same principle IFRS/US GAAP use for current tax expense, independent of the specific Japanese tax rates or the three-tax bundling convention.

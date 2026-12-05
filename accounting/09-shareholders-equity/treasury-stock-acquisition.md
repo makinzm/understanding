@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Treasury Stock Acquisition
 
+**Key term:** 自己株式(じこかぶしき) — Treasury Stock (Balance Sheet, contra-Equity).
+
 ## Core Concept
 
 Treasury stock (自己株式(じこかぶしき)) is a company's own previously-issued shares that it has reacquired, recorded at acquisition cost as a contra-equity account — a deduction from total shareholders' equity, not an asset — since a company cannot own a claim on itself. It is never remeasured to fair value while held; the only accounting that happens to it afterward is retirement (removing it permanently) or reissuance (selling it again), both covered in the next topic in this directory. IFRS and US GAAP apply the identical contra-equity, at-cost treatment to treasury stock, including the rule that no gain or loss is ever recognized on treasury-stock transactions in the income statement.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Held-to-Maturity Securities
 
+**Key term:** 満期保有目的の債券(まんきほゆうもくてきのさいけん) — Held-to-Maturity Securities (Balance Sheet, Asset; amortized cost, not remeasured to fair value).
+
 ## Core Concept
 
 Held-to-maturity securities (満期保有目的の債券(まんきほゆうもくてきのさいけん)) are bonds a company intends and is able to hold until they mature, so — unlike trading securities — they are NOT remeasured to fair value at period-end; market price fluctuations before maturity are simply ignored. If the bond was purchased at a discount or premium to its face value, the difference is instead amortized toward face value over the remaining life using the amortized cost method (償却原価法(しょうきゃくげんかほう)), so the carrying amount gradually converges to face value by the maturity date. IFRS and US GAAP apply the same amortized-cost, no-fair-value-remeasurement logic to debt instruments held with the intent and ability to collect contractual cash flows to maturity.

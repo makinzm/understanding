@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Capital Expenditure vs. Revenue Expenditure (Repairs)
 
+**Key terms:** 資本的支出(しほんてきしゅっしゅつ) — Capital Expenditure (capitalized into a Balance Sheet asset); 収益的支出(しゅうえきてきしゅっしゅつ) — Revenue Expenditure (Income Statement, Expense, via 修繕費 Repair Expense).
+
 ## Core Concept
 
 When spending on an existing fixed asset extends its useful life or increases its value (e.g. a major renovation, often including leasehold improvements on rented space), it is a capital expenditure (資本的支出(しほんてきしゅっしゅつ)) and must be capitalized — added to the asset's cost and depreciated going forward — rather than expensed immediately. Ordinary maintenance that merely restores the asset to its normal working condition is instead a revenue expenditure (収益的支出(しゅうえきてきしゅっしゅつ)), recorded directly as repair expense (修繕費(しゅうぜんひ)) in the current period. Misclassifying one as the other understates or overstates current-period profit, which is exactly why Nissho Boki 2nd Grade tests the distinction explicitly. IFRS/US GAAP apply the identical "does this extend useful life/capacity, or merely maintain it" test to decide capitalization versus expensing.

@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Fixed Asset Exchange (Trade-In)
 
+**Key term:** 買換え(かいかえ) — Trade-In Exchange (a combined transaction, not an account; produces a Gain/Loss on Disposal, Income Statement, plus a new Balance Sheet asset).
+
 ## Core Concept
 
 A trade-in exchange (買換え(かいかえ)) disposes of an old fixed asset and acquires a new one in a single transaction, where the old asset's trade-in allowance is credited against the new asset's price instead of being received as separate cash. The old asset is still removed at its book value, any gain or loss on the old asset is still recognized the same way as an ordinary disposal, and the new asset is capitalized at its own cash-equivalent price (trade-in allowance plus any additional cash paid) — not simply carried over at the old asset's book value. This separates "dispose of the old asset" and "acquire the new asset" as two conceptually distinct events bundled into one entry.

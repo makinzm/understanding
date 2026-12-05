@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Capital Stock Issuance
 
+**Key term:** 資本金(しほんきん) — Capital Stock (Balance Sheet, Equity).
+
 ## Core Concept
 
 When a stock company (株式会社(かぶしきがいしゃ)) issues new shares for cash, Japanese corporate law permits the full proceeds to be credited to Capital Stock (資本金(しほんきん)), but also allows up to half of the issue price to instead be credited to a capital reserve (資本準備金(しほんじゅんびきん)) — a choice management makes at issuance, not an automatic split. This is a Japan-specific statutory option; IFRS/US GAAP would simply record the full proceeds as share capital (and additional paid-in capital, if par value differs from issue price), without this discretionary Japanese reserve-allocation choice. Either way, the total equity recognized is identical — only the split between the two account labels changes.

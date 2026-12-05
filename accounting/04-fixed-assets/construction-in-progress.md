@@ -6,6 +6,8 @@
 
 # Nissho Boki 2nd Grade: Construction in Progress
 
+**Key term:** 建設仮勘定(けんせつかりかんじょう) — Construction in Progress (Balance Sheet, Asset — a temporary holding account before transfer to a permanent asset like 建物, Buildings).
+
 ## Core Concept
 
 Construction in progress (建設仮勘定(けんせつかりかんじょう)) is a temporary holding account for payments made toward a fixed asset — typically a building — that is still being constructed and is not yet ready for its intended use. No depreciation is recorded while costs sit in this account, because depreciation only begins once the asset is actually placed into service; this is the key reason the account exists separately from the final asset account rather than capitalizing payments directly into, say, Buildings. Once construction completes, the full accumulated balance transfers into the permanent asset account in a single reclassification entry. IFRS and US GAAP apply the same logic under "assets under construction," withholding depreciation until the asset is available for use.

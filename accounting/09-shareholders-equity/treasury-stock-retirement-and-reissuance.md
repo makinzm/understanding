@@ -6,9 +6,11 @@
 
 # Nissho Boki 2nd Grade: Treasury Stock Retirement and Reissuance
 
+**Key terms:** 自己株式(じこかぶしき) — Treasury Stock (Balance Sheet, contra-Equity); その他資本剰余金(そのたしほんじょうよきん) — Other Capital Surplus (Balance Sheet, Equity).
+
 ## Core Concept
 
-Treasury stock held after acquisition eventually either retires (消却(しょうきゃく), permanently cancelled, removed from the books against retained earnings or capital surplus) or is reissued (再発行は実務用語ではないが売却(ばいきゃく), sold back to the market). Whichever happens, no gain or loss is ever recognized in the income statement; a reissuance above cost credits Other Capital Surplus (その他資本剰余金(そのたしほんじょうよきん)), while a reissuance below cost debits Other Capital Surplus (and, if that account's balance is insufficient, the shortfall reduces retained earnings instead). This "never touch the income statement" rule is the single most important fact to remember about treasury stock, and matches IFRS/US GAAP's identical prohibition on recognizing treasury-stock gains/losses in profit or loss.
+Treasury stock held after acquisition eventually either retires (消却(しょうきゃく), permanently cancelled, removed from the books against retained earnings or capital surplus) or is reissued (再発行(さいはっこう), not strictly a formal bookkeeping term but commonly used alongside 売却(ばいきゃく), sold back to the market). Whichever happens, no gain or loss is ever recognized in the income statement; a reissuance above cost credits Other Capital Surplus (その他資本剰余金(そのたしほんじょうよきん)), while a reissuance below cost debits Other Capital Surplus (and, if that account's balance is insufficient, the shortfall reduces retained earnings instead). This "never touch the income statement" rule is the single most important fact to remember about treasury stock, and matches IFRS/US GAAP's identical prohibition on recognizing treasury-stock gains/losses in profit or loss.
 
 ## Example Entry (Reissuance Above Cost)
 
