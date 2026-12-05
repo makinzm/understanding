@@ -9,25 +9,26 @@ Each category directory gets a short `README.md` index plus its topic files.
 
 ## Commercial bookkeeping (商業簿記)
 
-- [x] `01-basic/` — terminology.md (done, merged)
-- [ ] `01-basic/` — ledger-and-journal-flow.md, trial-balance.md, closing-entries-overview.md
-- [ ] `02-cash-and-receivables/` — petty-cash-and-bank-reconciliation.md, notes-receivable.md, notes-payable.md, allowance-for-doubtful-accounts.md, bad-debt-write-off.md, electronic-receivables.md
-- [ ] `03-inventory/` — periodic-vs-perpetual-inventory.md, inventory-valuation-fifo.md, inventory-valuation-average-cost.md, lower-of-cost-or-market.md, inventory-write-down-losses.md
-- [ ] `04-fixed-assets/` — acquisition-cost.md, straight-line-depreciation.md, declining-balance-depreciation.md, units-of-production-depreciation.md, disposal.md, exchange.md, impairment.md, construction-in-progress.md, leasehold-improvements.md
-- [ ] `05-intangible-and-deferred-assets/` — intangible-assets-overview.md, goodwill.md, software-capitalization.md, deferred-assets.md
-- [ ] `06-investments-and-securities/` — trading-securities.md, held-to-maturity-securities.md, available-for-sale-securities.md, subsidiary-and-affiliate-shares.md, securities-impairment.md
-- [ ] `07-liabilities-and-provisions/` — accrued-liabilities.md, provisions-overview.md, allowance-for-bonuses.md, retirement-benefit-obligations.md, asset-retirement-obligations.md
-- [ ] `08-bonds-payable/` — issuance-at-par.md, issuance-at-discount.md, issuance-at-premium.md, effective-interest-amortization.md, straight-line-amortization.md, redemption.md, convertible-bonds.md
-- [ ] `09-shareholders-equity/` — capital-stock-issuance.md, capital-surplus.md, retained-earnings-appropriation.md, treasury-stock-acquisition.md, treasury-stock-retirement-and-reissuance.md, dividends.md, stock-split.md
-- [ ] `10-tax-accounting/` — corporate-income-tax.md, consumption-tax.md, deferred-tax-overview.md, temporary-differences.md, deferred-tax-assets-and-liabilities.md
-- [ ] `11-foreign-currency/` — transactions.md, year-end-translation.md, forward-exchange-contracts.md
-- [ ] `12-leases/` — finance-vs-operating-lease.md, finance-lease-accounting-lessee.md, operating-lease-accounting.md
-- [ ] `13-consolidated-accounting/` — scope-and-control.md, capital-consolidation.md, intercompany-elimination.md, non-controlling-interests.md, consolidated-balance-sheet.md, consolidated-income-statement.md, equity-method.md
-- [ ] `14-branch-accounting/` — head-office-branch-accounts.md, inter-branch-transactions.md, branch-statement-combination.md
-- [ ] `15-cash-flow-statement/` — overview.md, operating-direct-method.md, operating-indirect-method.md, investing-activities.md, financing-activities.md
-- [ ] `16-financial-statements/` — balance-sheet-format.md, income-statement-format.md, statement-of-changes-in-equity.md, notes-to-financial-statements.md
-- [ ] `17-correcting-entries/` — error-correction.md, prior-period-adjustments.md
-- [ ] `18-revenue-recognition/` — five-step-model.md, installment-sales.md, long-term-construction-contracts.md
+- [x] `01-basic/` — terminology.md, ledger-and-journal-flow.md, trial-balance.md, closing-entries-overview.md
+- [x] `02-cash-and-receivables/` — petty-cash-and-bank-reconciliation.md, notes-receivable.md, notes-payable.md, allowance-for-doubtful-accounts.md, bad-debt-write-off.md, electronic-receivables.md
+- [x] `03-inventory/` — periodic-vs-perpetual-inventory.md, inventory-valuation-fifo.md, inventory-valuation-average-cost.md, lower-of-cost-or-market.md, inventory-write-down-losses.md
+- [x] `04-fixed-assets/` — acquisition-cost.md, straight-line-depreciation.md, declining-balance-depreciation.md, units-of-production-depreciation.md, disposal.md, exchange.md, impairment.md, construction-in-progress.md, leasehold-improvements.md
+- [x] `05-intangible-and-deferred-assets/` — intangible-assets-overview.md, goodwill.md, software-capitalization.md, deferred-assets.md
+- [x] `06-investments-and-securities/` — trading-securities.md, held-to-maturity-securities.md, available-for-sale-securities.md, subsidiary-and-affiliate-shares.md, securities-impairment.md
+- [x] `07-liabilities-and-provisions/` — accrued-liabilities.md, provisions-overview.md, allowance-for-bonuses.md, retirement-benefit-obligations.md, asset-retirement-obligations.md
+- [x] `08-bonds-payable/` — issuance-at-par.md, issuance-at-discount.md, issuance-at-premium.md, effective-interest-amortization.md, straight-line-amortization.md, redemption.md, convertible-bonds.md
+- [x] `09-shareholders-equity/` — capital-stock-issuance.md, capital-surplus.md, retained-earnings-appropriation.md, treasury-stock-acquisition.md, treasury-stock-retirement-and-reissuance.md, dividends.md, stock-split.md
+- [x] `10-tax-accounting/` — corporate-income-tax.md, consumption-tax.md, deferred-tax-overview.md, temporary-differences.md, deferred-tax-assets-and-liabilities.md
+- [x] `11-foreign-currency/` — transactions.md, year-end-translation.md, forward-exchange-contracts.md
+- [x] `12-leases/` — finance-vs-operating-lease.md, finance-lease-accounting-lessee.md, operating-lease-accounting.md
+- [x] `13-consolidated-accounting/` — scope-and-control.md, capital-consolidation.md, intercompany-elimination.md, non-controlling-interests.md, consolidated-balance-sheet.md, consolidated-income-statement.md, equity-method.md
+- [x] `14-branch-accounting/` — head-office-branch-accounts.md, inter-branch-transactions.md, branch-statement-combination.md
+- [x] `15-cash-flow-statement/` — overview.md, operating-direct-method.md, operating-indirect-method.md, investing-activities.md, financing-activities.md
+- [x] `16-financial-statements/` — balance-sheet-format.md, income-statement-format.md, statement-of-changes-in-equity.md, notes-to-financial-statements.md
+- [x] `17-correcting-entries/` — error-correction.md, prior-period-adjustments.md
+- [x] `18-revenue-recognition/` — five-step-model.md, installment-sales.md, long-term-construction-contracts.md
+
+All 18 commercial-bookkeeping (商業簿記) categories complete as of PR #1060.
 
 ## Industrial bookkeeping / cost accounting (工業簿記・原価計算)
 
