@@ -1,0 +1,54 @@
+# Nissho Boki 2nd Grade curriculum — full build-out
+
+Follows the approved scaffold from PR #1057 (`accounting/01-basic/terminology.md`, now merged).
+Builds out the rest of the Nissho Boki 2nd Grade (日商簿記2級) syllabus as one-topic-per-file
+markdown, each 100-300 words of prose with 3-5 `##` headings, furigana on Japanese terms,
+balanced journal entries as tables, and IFRS/US GAAP mapping notes where applicable.
+
+Each category directory gets a short `README.md` index plus its topic files.
+
+## Commercial bookkeeping (商業簿記)
+
+- [x] `01-basic/` — terminology.md (done, merged)
+- [ ] `01-basic/` — ledger-and-journal-flow.md, trial-balance.md, closing-entries-overview.md
+- [ ] `02-cash-and-receivables/` — petty-cash-and-bank-reconciliation.md, notes-receivable.md, notes-payable.md, allowance-for-doubtful-accounts.md, bad-debt-write-off.md, electronic-receivables.md
+- [ ] `03-inventory/` — periodic-vs-perpetual-inventory.md, inventory-valuation-fifo.md, inventory-valuation-average-cost.md, lower-of-cost-or-market.md, inventory-write-down-losses.md
+- [ ] `04-fixed-assets/` — acquisition-cost.md, straight-line-depreciation.md, declining-balance-depreciation.md, units-of-production-depreciation.md, disposal.md, exchange.md, impairment.md, construction-in-progress.md, leasehold-improvements.md
+- [ ] `05-intangible-and-deferred-assets/` — intangible-assets-overview.md, goodwill.md, software-capitalization.md, deferred-assets.md
+- [ ] `06-investments-and-securities/` — trading-securities.md, held-to-maturity-securities.md, available-for-sale-securities.md, subsidiary-and-affiliate-shares.md, securities-impairment.md
+- [ ] `07-liabilities-and-provisions/` — accrued-liabilities.md, provisions-overview.md, allowance-for-bonuses.md, retirement-benefit-obligations.md, asset-retirement-obligations.md
+- [ ] `08-bonds-payable/` — issuance-at-par.md, issuance-at-discount.md, issuance-at-premium.md, effective-interest-amortization.md, straight-line-amortization.md, redemption.md, convertible-bonds.md
+- [ ] `09-shareholders-equity/` — capital-stock-issuance.md, capital-surplus.md, retained-earnings-appropriation.md, treasury-stock-acquisition.md, treasury-stock-retirement-and-reissuance.md, dividends.md, stock-split.md
+- [ ] `10-tax-accounting/` — corporate-income-tax.md, consumption-tax.md, deferred-tax-overview.md, temporary-differences.md, deferred-tax-assets-and-liabilities.md
+- [ ] `11-foreign-currency/` — transactions.md, year-end-translation.md, forward-exchange-contracts.md
+- [ ] `12-leases/` — finance-vs-operating-lease.md, finance-lease-accounting-lessee.md, operating-lease-accounting.md
+- [ ] `13-consolidated-accounting/` — scope-and-control.md, capital-consolidation.md, intercompany-elimination.md, non-controlling-interests.md, consolidated-balance-sheet.md, consolidated-income-statement.md, equity-method.md
+- [ ] `14-branch-accounting/` — head-office-branch-accounts.md, inter-branch-transactions.md, branch-statement-combination.md
+- [ ] `15-cash-flow-statement/` — overview.md, operating-direct-method.md, operating-indirect-method.md, investing-activities.md, financing-activities.md
+- [ ] `16-financial-statements/` — balance-sheet-format.md, income-statement-format.md, statement-of-changes-in-equity.md, notes-to-financial-statements.md
+- [ ] `17-correcting-entries/` — error-correction.md, prior-period-adjustments.md
+- [ ] `18-revenue-recognition/` — five-step-model.md, installment-sales.md, long-term-construction-contracts.md
+
+## Industrial bookkeeping / cost accounting (工業簿記・原価計算)
+
+- [ ] `20-cost-accounting-basics/` — purpose-and-flow.md, classification-by-tracing.md, classification-by-behavior.md, cost-accounting-cycle.md
+- [ ] `21-material-costs/` — accounting.md, purchase-and-issue.md, variance.md
+- [ ] `22-labor-costs/` — accounting.md, direct-vs-indirect.md, variance.md
+- [ ] `23-overhead-costs/` — accounting.md, allocation-rates.md, application-and-variance.md
+- [ ] `24-job-order-costing/` — overview.md, job-cost-sheet.md, worked-example.md
+- [ ] `25-process-costing/` — overview.md, equivalent-units.md, weighted-average-method.md, fifo-method.md, normal-and-abnormal-loss.md
+- [ ] `26-departmental-costing/` — overview.md, direct-allocation-method.md, step-down-allocation-method.md, reciprocal-allocation-method.md
+- [ ] `27-joint-and-by-products/` — joint-products.md, by-products.md
+- [ ] `28-standard-costing/` — overview.md, material-price-variance.md, material-quantity-variance.md, labor-rate-variance.md, labor-efficiency-variance.md, overhead-spending-variance.md, overhead-volume-variance.md
+- [ ] `29-direct-costing-and-cvp/` — direct-vs-full-costing.md, cvp-analysis.md, break-even-point.md, contribution-margin.md, segment-profit-reporting.md
+- [ ] `30-budgeting/` — master-budget.md, flexible-budget.md, budget-variance-analysis.md
+
+## Per-category README
+
+- [ ] One short `README.md` per numbered category directory (index + scope), ~29 files.
+
+## Delivery
+
+- [ ] Commit per category directory, `make test` after each batch.
+- [ ] Open a PR once a logical group of categories is complete (grouping to keep PRs reviewable — plan: PR per ~5-7 categories rather than one 250-file PR).
+- [ ] Spot-check DoD compliance per category (not every file) by running the live `dod-understanding-accounting-*` Agents on 1 file per category, since exhaustive per-file agent review across ~250 files is not cost-effective; self-check every file against the same rubric while writing it.
